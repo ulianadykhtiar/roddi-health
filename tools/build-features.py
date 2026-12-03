@@ -73,6 +73,23 @@ def nextb(time, label, badge, who, sub, btn):
             f'<div class="ip-ni"><div class="ip-nw"><div><b>{who}</b><span>{sub}</span></div></div>'
             f'<div class="ip-start"><b>{btn}</b><span><img alt="" src="{H}chev-dark.svg"></span></div></div></div></div>')
 
+def nextcard(label, badge, who, sub, btn):
+    """The next-step card on its own, as in the app (the same parts as the hero phone, .ip-v2 in app-home.css)."""
+    return (f'<div class="fx fx-next ip-v2" style="{at(14, 14, 280, 2)}"><div class="ip-nc"><div class="ip-nt"><b>{label}</b>'
+            f'<span class="ip-badge"><img alt="" src="{H}timer.svg">{badge}</span></div>'
+            f'<div class="ip-ni"><div class="ip-nw"><span class="ip-plus"><i></i><i></i><b>+3</b></span><div><b>{who}</b><span>{sub}</span></div></div>'
+            f'<div class="ip-start"><b>{btn}</b><span><img alt="" src="{H}chev-dark.svg"></span></div></div></div></div>')
+
+MOOD_CAL = ('<svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">'
+            '<path d="M11 20H6a2.5 2.5 0 0 1-2.5-2.5v-10A2.5 2.5 0 0 1 6 5h12a2.5 2.5 0 0 1 2.5 2.5V11"/><path d="M8 3v4M16 3v4M3.5 10h17"/>'
+            '<path d="M17 21.2s-3.6-2-3.6-4.4a1.9 1.9 0 0 1 3.6-.9 1.9 1.9 0 0 1 3.6.9c0 2.4-3.6 4.4-3.6 4.4z"/></svg>')
+MOOD_GO = '<svg aria-hidden="true" class="fx-mood-go" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg>'
+
+def moodcard(title, days, moods):
+    cells = ''.join(f'<span><small>{d}</small><i><img alt="" src="{H}mood-{m}.png"></i></span>' for d, m in zip(days, moods))
+    return (f'<div class="ip-card fx fx-mood" style="{at(178, 268, 372, 3)}"><div class="fx-mood-h">{MOOD_CAL}<b>{title}</b>{MOOD_GO}</div>'
+            f'<div class="fx-mood-row">{cells}</div></div>')
+
 def card(x, y, w, z, inner, cls=''):
     return f'<div class="ip-card fx {cls}" style="{at(x, y, w, z)}">{inner}</div>'
 
@@ -81,7 +98,7 @@ def li(text, on=False):
     return f'<div class="fx-li"><span class="fx-dot{" on" if on else ""}">{mark}</span>{text}</div>'
 
 def scene_reminders():
-    return (card(14, 14, 346, 2, sec('Важливе на сьогодні', '1 з 3') + nextb('11:00', 'Наступний крок:', 'через 15 хв', 'Мартін, Арчі', '3 препарати', 'Дати ліки'))
+    return (nextcard('Наступний крок:', 'через 18:23 хв', 'Мартін, Арчі, Андрійко', '3 тварини · 4 задачі', 'Розпочати')
       + f'<div style="{at(190, 334, 340, 3)}">{notif("Час дати Мелоксикам 💊", "Мартін · 0,05 мл")}</div>'
       + card(372, 56, 178, 3, '<b class="fx-t">Курс антибіотика</b><span class="fx-s">день 6 з 10 · Арчі</span>'
              '<div class="w-seg-week"><i></i><i></i><i></i><i></i><i></i><i></i><i class="off"></i><i class="off"></i><i class="off"></i><i class="off"></i></div>'))
@@ -100,7 +117,7 @@ def scene_state():
     faces = ''.join(f'<span><i class="{c}">{e}</i>{d}</span>' for e, c, d in [('😊', 'ok', 'Пн'), ('😊', 'ok', 'Вт'), ('😐', '', 'Ср'), ('🤧', 'bad', 'Чт'), ('😐', '', 'Пт'), ('😊', 'ok', 'Сб'), ('', 'empty', 'Нд')])
     return (card(20, 20, 352, 2, f'<div class="fx-top"><span class="fx-h"><img alt="" src="{H}sun.svg">Вага · Мартін</span><span class="fx-chip">+3 г за тиждень</span></div>'
                  '<div class="w-big mt-[10px]">338 <small>г</small></div><div class="w-seg"><span class="on">Тиждень</span><span>Місяць</span><span>Рік</span></div>' + chart)
-      + card(228, 262, 320, 3, '<div class="fx-top"><span class="fx-h">Симптоми · Арчі</span><em>цей тиждень</em></div>' + f'<div class="fx-faces">{faces}</div>')
+      + moodcard('Самопочуття за тиждень', ['Пн', 'Вт', 'Ср', 'Чт', 'Пт', 'Сб', 'Нд'], ['good', 'bad', 'meh', 'meh', 'good', 'bad', 'good'])
       + f'<div class="w w-glass" style="{at(396, 116, 154, 4)};padding:12px 14px"><span class="text-[11px] font-semibold text-[#8a90a8]">Нотатка · Чт</span><b class="mt-[3px] block text-[13px] leading-[1.3]">Чхав зранку, апетит нормальний 🤧</b></div>')
 
 def scene_vet():
