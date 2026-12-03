@@ -195,3 +195,29 @@
 
 /* Cards stack on scroll: the card that slides up casts a soft shadow on the one below it, so they do not blend. */
 @media (min-width: 1024px) { .fp .fp-card { box-shadow: 0 -10px 36px -14px rgba(90,120,200,.2); } }
+
+/* "Reminders" scene: the next-step card on its own, as in the app (same parts as the hero phone, .ip-v2 in app-home.css),
+   and the reminder notification with a pill on a pale blue-grey tile instead of the app logo. */
+.fx-next .ip-nc { box-shadow: 0 14px 30px -12px rgba(42,95,186,.45); }
+.w-notif .logo-pill { background: #e7eef9; }
+.w-notif .logo-pill img { width: 40px; height: 40px; }
+
+/* "State" scene: the week's wellbeing card, as in the app: a calendar-with-heart icon, the title and a chevron,
+   then the seven days with a mood ball on a pale tile. */
+.fx-mood { padding: 18px 18px 20px; border-radius: 24px; }
+.fx-mood-h { display: flex; align-items: center; gap: 10px; color: #1a2234; }
+.fx-mood-h b { flex: 1; font-size: 18px; font-weight: 700; letter-spacing: -0.02em; white-space: nowrap; }
+.fx-mood-go { flex: none; color: #8a93a6; }
+.fx-mood-row { display: flex; justify-content: space-between; gap: 6px; margin-top: 18px; }
+.fx-mood-row span { display: flex; flex-direction: column; align-items: center; gap: 10px; }
+.fx-mood-row small { font-size: 13px; font-weight: 500; color: #6b7488; }
+.fx-mood-row i { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 12px; background: #f4f5f8; }
+.fx-mood-row img { width: 22px; height: 22px; }
+@media (max-width: 1023px) {
+  .fx-mood { padding: 16px 14px 16px; }
+  .fx-mood-h b { font-size: 16px; }
+  .fx-mood-row { gap: 4px; margin-top: 14px; }
+  .fx-mood-row span { flex: 1; min-width: 0; gap: 8px; }
+  .fx-mood-row i { width: 100%; max-width: 40px; height: auto; aspect-ratio: 1; border-radius: 10px; }
+  .fx-mood-row img { width: 55%; height: auto; }
+}
