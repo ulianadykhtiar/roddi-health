@@ -189,6 +189,9 @@ input::placeholder { color: inherit; opacity: 1; }
 .chip:disabled:hover { border-color: rgba(20,20,22,.2); color: inherit; }
 @media (min-width: 768px) { .chip { padding: 10px 20px; } }
 .blog-search input::-webkit-search-cancel-button { display: none; }
+/* Blog search: the hint text is light grey (the global input::placeholder rule would make it black) and a long hint ends with "…" instead of running to the edge. */
+.blog-search input { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.blog-search input::placeholder { color: #a2a6ad; opacity: 1; text-overflow: ellipsis; }
 .blog-card mark { background: rgba(202,222,248,.7); color: inherit; border-radius: 4px; padding: 0 2px; }
 .blog-card--hero mark { background: rgba(202,222,248,.9); color: #141416; }
 .blog-hero-title { font-size: clamp(28px, 3vw, 42px); }
