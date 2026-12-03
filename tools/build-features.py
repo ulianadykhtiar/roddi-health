@@ -46,7 +46,7 @@ def duo(*imgs):
     return '<span class="w-duo">' + ''.join(f'<img alt="" src="{i}">' for i in imgs) + '</span>'
 
 def notif(title, sub, when='зараз', glass=True):
-    return (f'<div class="w w-notif{" w-glass" if glass else ""}"><span class="logo logo-pill"><img alt="" src="assets/home/pill.png"></span>'
+    return (f'<div class="w w-notif{" w-glass" if glass else ""}"><span class="logo"><img alt="" src="assets/logo-white.svg"></span>'
             f'<div class="min-w-0 flex-1"><div class="flex justify-between gap-[8px]"><small>Roddi Health</small><small class="!normal-case !tracking-normal">{when}</small></div>'
             f'<b>{title}</b><span>{sub}</span></div></div>')
 

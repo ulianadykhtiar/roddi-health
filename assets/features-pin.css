@@ -196,11 +196,8 @@
 /* Cards stack on scroll: the card that slides up casts a soft shadow on the one below it, so they do not blend. */
 @media (min-width: 1024px) { .fp .fp-card { box-shadow: 0 -10px 36px -14px rgba(90,120,200,.2); } }
 
-/* "Reminders" scene: the next-step card on its own, as in the app (same parts as the hero phone, .ip-v2 in app-home.css),
-   and the reminder notification with a pill on a pale blue-grey tile instead of the app logo. */
+/* "Reminders" scene: the next-step card on its own, as in the app (same parts as the hero phone, .ip-v2 in app-home.css). */
 .fx-next .ip-nc { box-shadow: 0 14px 30px -12px rgba(42,95,186,.45); }
-.w-notif .logo-pill { background: #e7eef9; }
-.w-notif .logo-pill img { width: 40px; height: 40px; }
 
 /* "State" scene: the week's wellbeing card, as in the app: a calendar-with-heart icon, the title and a chevron,
    then the seven days with a mood ball on a pale tile. */
