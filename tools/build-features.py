@@ -75,7 +75,7 @@ def nextb(time, label, badge, who, sub, btn):
 
 def nextcard(label, badge, who, sub, btn):
     """The next-step card on its own, as in the app (the same parts as the hero phone, .ip-v2 in app-home.css)."""
-    return (f'<div class="fx fx-next ip-v2" style="{at(14, 14, 280, 2)}"><div class="ip-nc"><div class="ip-nt"><b>{label}</b>'
+    return (f'<div class="fx fx-next ip-v2" style="{at(36, 22, 280, 2)}"><div class="ip-nc"><div class="ip-nt"><b>{label}</b>'
             f'<span class="ip-badge"><img alt="" src="{H}timer.svg">{badge}</span></div>'
             f'<div class="ip-ni"><div class="ip-nw"><span class="ip-plus"><i></i><i></i><b>+3</b></span><div><b>{who}</b><span>{sub}</span></div></div>'
             f'<div class="ip-start"><b>{btn}</b><span><img alt="" src="{H}chev-dark.svg"></span></div></div></div></div>')
