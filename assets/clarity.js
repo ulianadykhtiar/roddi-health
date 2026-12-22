@@ -13,8 +13,8 @@
   var EN = l.documentElement.lang === 'en';
   var live = c.location.hostname === 'roddihealth.app';
   var TEXT = EN
-    ? { msg: 'We use Microsoft Clarity to see how people use the site. Allow analytics cookies?', yes: 'Allow', no: 'Decline', more: 'Details', settings: 'Cookie settings', label: 'Cookies', href: '/en/privacy.html#cookies' }
-    : { msg: 'Ми використовуємо Microsoft Clarity, щоб бачити, як люди користуються сайтом. Дозволити аналітичні cookies?', yes: 'Дозволити', no: 'Відхилити', more: 'Докладніше', settings: 'Налаштування cookies', label: 'Cookies', href: '/privacy.html#cookies' };
+    ? { msg: 'We use Microsoft Clarity to see how people use the site. Allow analytics cookies?', yes: 'Allow', no: 'Decline', more: 'Details', settings: 'Cookie settings', label: 'Cookies', href: '/en/privacy#cookies' }
+    : { msg: 'Ми використовуємо Microsoft Clarity, щоб бачити, як люди користуються сайтом. Дозволити аналітичні cookies?', yes: 'Дозволити', no: 'Відхилити', more: 'Докладніше', settings: 'Налаштування cookies', label: 'Cookies', href: '/privacy#cookies' };
 
   function internal() { try { return localStorage.getItem('roddi:internal') === '1'; } catch (e) { return false; } }
   function read() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }

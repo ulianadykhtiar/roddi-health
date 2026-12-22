@@ -1248,7 +1248,7 @@ LABEL = {
 }
 TOPIC_EN = {'Симптоми': 'Symptoms', 'Харчування': 'Nutrition', 'Догляд': 'Care', 'Невідкладне': 'Urgent'}
 MONTHS_EN = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
-INFO_URL_UK, INFO_URL_EN = '/blog/pro-materialy.html', '/en/blog/pro-materialy.html'
+INFO_URL_UK, INFO_URL_EN = '/blog/pro-materialy', '/en/blog/pro-materialy'
 
 
 def en_date(iso):
@@ -1301,13 +1301,14 @@ def strip_reveal(x):
 
 def relink(x):
     """Article and hub pages sit at different depths, so every link is made root-absolute."""
-    x = re.sub(r'(src|href)="(assets/|index\.html|blog\.html|privacy\.html|en/)', lambda m: '%s="/%s' % (m.group(1), m.group(2)), x)
+    x = re.sub(r'(src|href)="(assets/|en/)', lambda m: '%s="/%s' % (m.group(1), m.group(2)), x)
+    x = re.sub(r'(src|href)="(index|blog|privacy)\.html', lambda m: '%s="/%s' % (m.group(1), '' if m.group(2) == 'index' else m.group(2)), x)
     return strip_reveal(x)
 
 
 def relink_en(x):
     """en/blog.html mostly uses root paths already; its few relative ones point into en/."""
-    x = re.sub(r'(src|href)="(index|privacy|thank-you|blog)\.html', lambda m: '%s="/en/%s.html' % (m.group(1), m.group(2)), x)
+    x = re.sub(r'(src|href)="(index|privacy|thank-you|blog)(?:\.html)?(?=["#])', lambda m: '%s="/en%s' % (m.group(1), '' if m.group(2) == 'index' else '/' + m.group(2)), x)
     return strip_reveal(x)
 
 
@@ -1326,7 +1327,7 @@ UP = {'uk': '/', 'en': '/'}
 DIR = {'uk': 'blog', 'en': 'en/blog'}
 LOCALE = {'uk': 'uk_UA', 'en': 'en_US'}
 OG_IMG = {'uk': 'assets/og-uk-v4.jpg', 'en': 'assets/og-en-v4.jpg'}
-THANKS = {'uk': '/thank-you.html', 'en': '/en/thank-you.html'}
+THANKS = {'uk': '/thank-you', 'en': '/en/thank-you'}
 SKIP = {'uk': 'Перейти до змісту', 'en': 'Skip to content'}
 
 
@@ -1367,7 +1368,7 @@ def hub_path(rodent, lang):
 
 
 def file_href(slug, lang):
-    return '/' + art_path(slug, lang) + '.html'
+    return '/' + art_path(slug, lang)
 
 
 def url_of(slug, lang):
@@ -1385,9 +1386,9 @@ def page(lang, slug, title, desc, jsonld, main, img=None, og='article'):
                       '\n  <link rel="alternate" hreflang="x-default" href="%s">') % (url_of(slug, 'uk'), url_of(slug, 'en'), url_of(slug, 'uk'))
         # The language switch leads to the same article in the other language.
         if lang == 'uk':
-            nav = nav.replace('href="/en/blog.html" class="lang-opt"', 'href="%s" class="lang-opt"' % file_href(slug, 'en'))
+            nav = nav.replace('href="/en/blog" class="lang-opt"', 'href="%s" class="lang-opt"' % file_href(slug, 'en'))
         else:
-            nav = nav.replace('href="/blog.html" class="lang-opt"', 'href="%s" class="lang-opt"' % file_href(slug, 'uk'))
+            nav = nav.replace('href="/blog" class="lang-opt"', 'href="%s" class="lang-opt"' % file_href(slug, 'uk'))
     return f'''<!doctype html>
 <html lang="{lang}">
 <head>
@@ -1457,7 +1458,7 @@ T = {
         sources_h='Джерела',
         checked='Факти звірено з джерелами %s. Знайшли помилку чи посилання не відкривається? Напишіть на <a href="mailto:roddihealth@gmail.com">roddihealth@gmail.com</a>.',
         related_label='Схожі матеріали', related_h='Читайте також', author='Редакція Roddi Health',
-        home_url='/index.html', blog_url='/blog.html', blog_ld=BASE + '/blog', home_ld=BASE + '/'),
+        home_url='/', blog_url='/blog', blog_ld=BASE + '/blog', home_ld=BASE + '/'),
     'en': dict(
         note=('<p class="ar-note"><b>Reference material.</b> This is general information from open sources, not a diagnosis or a prescription, '
               'and it does not replace a consultation with a vet. Talk to a vet before making any decision about your animal’s health. '
@@ -1476,7 +1477,7 @@ T = {
         sources_h='Sources',
         checked='Facts checked against the sources on %s. Found a mistake or a link that doesn’t open? Write to <a href="mailto:roddihealth@gmail.com">roddihealth@gmail.com</a>.',
         related_label='Related articles', related_h='Read next', author='Roddi Health editorial team',
-        home_url='/en/index.html', blog_url='/en/blog.html', blog_ld=BASE + '/en/blog', home_ld=BASE + '/en/'),
+        home_url='/en', blog_url='/en/blog', blog_ld=BASE + '/en/blog', home_ld=BASE + '/en'),
 }
 
 
@@ -1512,7 +1513,7 @@ def article(a, lang):
             {'@type': 'ListItem', 'position': 4, 'name': x['title']}]},
     ]}
     main = f'''<main id="main" class="ar">
-  <nav class="ar-crumb" aria-label="{t['crumbs']}"><a href="{t['home_url']}">{t['home']}</a><span aria-hidden="true">/</span><a href="{t['blog_url']}">{t['blog']}</a><span aria-hidden="true">/</span><a href="/{hub_path(a['rodent'], lang)}.html">{e(LABEL[lang][a['rodent']])}</a><span aria-hidden="true">/</span><b>{e(x['title'])}</b></nav>
+  <nav class="ar-crumb" aria-label="{t['crumbs']}"><a href="{t['home_url']}">{t['home']}</a><span aria-hidden="true">/</span><a href="{t['blog_url']}">{t['blog']}</a><span aria-hidden="true">/</span><a href="/{hub_path(a['rodent'], lang)}">{e(LABEL[lang][a['rodent']])}</a><span aria-hidden="true">/</span><b>{e(x['title'])}</b></nav>
   <h1 class="t-h1">{e(x['title'])}</h1>
   <p class="ar-meta">{t['meta'] % date(updated, lang)}</p>
   <div class="ar-short soft-grad soft-grad--ask"><p class="ar-short-l">{t['short']}</p><p>{e(x['short'])}</p></div>
@@ -1535,7 +1536,7 @@ INFO_DESC = 'Як Roddi Health готує матеріали блогу: які 
 INFO_UPDATED = '2026-11-16'
 info_ld = {'@context': 'https://schema.org', '@type': 'WebPage', 'name': INFO_TITLE, 'description': INFO_DESC, 'url': BASE + '/blog/pro-materialy', 'inLanguage': 'uk', 'dateModified': INFO_UPDATED}
 info_main = f'''<main id="main" class="ar">
-  <nav class="ar-crumb" aria-label="Навігація"><a href="../index.html">Головна</a><span aria-hidden="true">/</span><a href="../blog.html">Блог</a><span aria-hidden="true">/</span><b>Про матеріали</b></nav>
+  <nav class="ar-crumb" aria-label="Навігація"><a href="/">Головна</a><span aria-hidden="true">/</span><a href="/blog">Блог</a><span aria-hidden="true">/</span><b>Про матеріали</b></nav>
   <h1 class="t-h1">{e(INFO_TITLE)}</h1>
   <p class="ar-meta">Оновлено {uk_date(INFO_UPDATED)}</p>
   <div class="ar-body">
@@ -1572,7 +1573,7 @@ INFO_TITLE_EN = 'About our blog articles and disclaimer'
 INFO_DESC_EN = 'How Roddi Health prepares its blog articles: which sources we use, how we mark external articles and fact-check dates, and how to report a mistake.'
 info_ld_en = {'@context': 'https://schema.org', '@type': 'WebPage', 'name': INFO_TITLE_EN, 'description': INFO_DESC_EN, 'url': BASE + '/en/blog/pro-materialy', 'inLanguage': 'en', 'dateModified': INFO_UPDATED}
 info_main_en = f'''<main id="main" class="ar">
-  <nav class="ar-crumb" aria-label="Breadcrumbs"><a href="/en/index.html">Home</a><span aria-hidden="true">/</span><a href="/en/blog.html">Blog</a><span aria-hidden="true">/</span><b>About our articles</b></nav>
+  <nav class="ar-crumb" aria-label="Breadcrumbs"><a href="/en">Home</a><span aria-hidden="true">/</span><a href="/en/blog">Blog</a><span aria-hidden="true">/</span><b>About our articles</b></nav>
   <h1 class="t-h1">{e(INFO_TITLE_EN)}</h1>
   <p class="ar-meta">Updated {en_date(INFO_UPDATED)}</p>
   <div class="ar-body">

@@ -95,6 +95,8 @@ for p in pages:
     for kind, ref in pg.refs:
         if ref in ('#', ''): bad(rel, f'dead {kind}="{ref}"'); continue
         if ref == '#top-of-page': continue
+        if kind == 'href' and re.match(r'^(https://roddihealth\.app)?[^:#?]*(\.html|/index)(#|\?|$)', ref) and not ref.startswith('//'):
+            bad(rel, f'href="{ref}" is an internal link with .html or /index: use the clean URL (python3 tools/clean-links.py)')
         t = resolve(p, ref)
         if t is None: continue
         if not t.is_file(): bad(rel, f'{kind}="{ref}" points to a missing file'); continue
