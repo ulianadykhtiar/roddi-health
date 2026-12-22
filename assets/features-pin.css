@@ -198,6 +198,8 @@
 
 /* "Reminders" scene: the next-step card on its own, as in the app (same parts as the hero phone, .ip-v2 in app-home.css). */
 .fx-next .ip-nc { box-shadow: 0 14px 30px -12px rgba(42,95,186,.45); }
+/* Desktop: the card a little larger (the whole card scales, so it keeps the app's proportions). */
+@media (min-width: 1024px) { .fx-next { transform: scale(1.15); transform-origin: 0 0; } }
 
 /* "State" scene: the week's wellbeing card, as in the app: a calendar-with-heart icon, the title and a chevron,
    then the seven days with a mood ball on a pale tile. */
