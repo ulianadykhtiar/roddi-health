@@ -145,7 +145,7 @@ SCENES = [scene_reminders, scene_state, scene_vet, scene_notes]
 
 def background(i):
     """A soft pastel picture behind the widgets; it drifts slowly (see the CSS)."""
-    return f'<div class="fp-glow" aria-hidden="true"><img alt="" src="assets/features/pastel-{i + 1}.jpg?v=blue1"></div>'
+    return f'<div class="fp-glow" aria-hidden="true"><img alt="" src="assets/features/pastel-{i + 1}.webp?v=blue1"></div>'
 
 def pill(text):
     return (f'<span class="inline-flex items-center gap-[8px] rounded-full border border-[#e7e9ec] bg-white text-[#0f0f11] px-[14px] py-[6px] text-[13px] font-medium">'

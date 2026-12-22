@@ -43,7 +43,7 @@ def hub_url(rodent, lang):
 
 
 def hub_href(rodent, lang):
-    return '/' + hub_path(rodent, lang) + '.html'
+    return '/' + hub_path(rodent, lang)
 
 
 def build(rodent, lang):
@@ -96,9 +96,9 @@ def build(rodent, lang):
            % (hub_url(rodent, 'uk'), hub_url(rodent, 'en'), hub_url(rodent, 'uk')))
     html = html.replace('<link rel="canonical" href="%s">' % url, '<link rel="canonical" href="%s">%s' % (url, alt), 1)
     if lang == 'uk':
-        html = html.replace('href="/en/blog.html" class="lang-opt"', 'href="%s" class="lang-opt"' % hub_href(rodent, 'en'))
+        html = html.replace('href="/en/blog" class="lang-opt"', 'href="%s" class="lang-opt"' % hub_href(rodent, 'en'))
     else:
-        html = html.replace('href="/blog.html" class="lang-opt"', 'href="%s" class="lang-opt"' % hub_href(rodent, 'uk'))
+        html = html.replace('href="/blog" class="lang-opt"', 'href="%s" class="lang-opt"' % hub_href(rodent, 'uk'))
     out = ROOT / (hub_path(rodent, lang) + '.html')
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(html, encoding='utf-8')

@@ -145,10 +145,10 @@ def build(lang):
     nav = strip_reveal(src[nav_start:src.index('</nav>', nav_start) + 6]).replace(' aria-current="page"', '')
     foot = strip_reveal(src[src.index('<footer id="early-access"'):src.index('</footer>') + 9]).replace('data-form="blog"', 'data-form="privacy"')
     # The language switch goes to the same page in the other language.
-    other = ('en/privacy.html' if lang == 'uk' else '/privacy.html')
+    other = ('/en/privacy' if lang == 'uk' else '/privacy')
     nav = re.sub(r'(<a href=")[^"]*(" class="lang-opt")', r'\g<1>%s\2' % other, nav, count=1)
 
-    home = 'index.html' if lang == 'uk' else '/en/index.html'
+    home = '/' if lang == 'uk' else '/en'
     main = f'''<main id="main" class="ar">
   <nav class="ar-crumb" aria-label="{c['nav']}"><a href="{home}">{c['home']}</a><span aria-hidden="true">/</span><b>{c['crumb']}</b></nav>
   <h1 class="t-h1">{c['h1']}</h1>

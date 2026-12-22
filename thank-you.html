@@ -86,11 +86,11 @@
 
 <header>
   <div class="mx-auto flex h-[72px] max-w-[1240px] items-center justify-between px-5 md:px-10">
-    <a href="index.html" class="flex items-center gap-[8px]" aria-label="Roddi Health — на головну">
+    <a href="/" class="flex items-center gap-[8px]" aria-label="Roddi Health — на головну">
       <img alt="" class="size-[34px]" src="assets/logo-mauve.svg?v=blue2">
       <span class="ff-montserrat text-[20px] font-semibold leading-[0.95] text-[#17171c]">roddi<br>health</span>
     </a>
-    <a href="index.html" class="btn-app btn-app-light btn-app-sm">← На головну</a>
+    <a href="/" class="btn-app btn-app-light btn-app-sm">← На головну</a>
   </div>
 </header>
 
@@ -321,8 +321,8 @@
     });
 
     // Sharing the landing page.
-    var url = new URL('index.html', location.href).href;
-    document.getElementById('share-url').textContent = url.replace(/^https?:\/\//, '').replace(/\/index\.html$/, '');
+    var url = location.origin + '/';
+    document.getElementById('share-url').textContent = url.replace(/^https?:\/\//, '').replace(/\/$/, '');
     var label = document.getElementById('copy-label');
     var labelText = label.querySelector('span');
     var copyMsg = document.getElementById('copy-msg');

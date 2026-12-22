@@ -16,7 +16,6 @@
     var l = d.querySelector('link[rel="alternate"][hreflang="' + lang + '"]');
     if (!l) return null;
     var p; try { p = new URL(l.href).pathname; } catch (e) { return null; }
-    if (!/(^|\.)roddihealth\.app$/.test(location.hostname) && p === '/en') p = '/en/index.html'; // local server has no clean URLs
     return p;
   }
 
