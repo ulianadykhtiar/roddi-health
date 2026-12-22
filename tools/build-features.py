@@ -19,7 +19,6 @@ ROOT = Path(__file__).resolve().parent.parent
 def svg(path, size=18, sw=2):
     return (f'<svg aria-hidden="true" width="{size}" height="{size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" '
             f'stroke-width="{sw}" stroke-linecap="round" stroke-linejoin="round">{path}</svg>')
-CHECK = svg('<path d="M5 12.5l4.5 4.5L19 7.5"/>', 13, 3.4)
 SPARK = '<path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6 5.6 18.4"/>'
 ICONS = ['<rect x="3" y="8.5" width="18" height="7" rx="3.5" transform="rotate(-35 12 12)"/><path d="m9.2 8 5.6 8"/>',
          '<path d="M4 19V5M4 19h16"/><path d="m7 15 4-4 3 3 5-6"/>',
@@ -33,113 +32,29 @@ FEATURES = [
     ('Нотатки', 'Усе під рукою', 'Нотатки, особливості здоров’я та швидкий пошук: знайдете потрібне за секунди, навіть якщо у вас кілька гризунів.'),
 ]
 
-A = 'assets/app/'
-MARTIN, ARCHIE, SKY = A + 'martin.png', A + 'archie.png', A + 'sky.png'
+# ---- scenes: 560×440 compositions of real app components ----
+# Captured from the running app by tools/capture-app/capture.mjs (sizes below are the app's own, in px).
+SHOTS = {'next': (274, 178), 'course': (370, 130), 'row-med': (282, 64), 'weight-chart': (362, 188), 'weight': (370, 133),
+         'mood': (370, 138), 'note': (370, 122), 'visit': (370, 366), 'report': (370, 347),
+         'search': (370, 48), 'notes': (370, 183), 'pet-archie': (370, 84), 'care': (370, 172)}
 
-def at(x, y, w=None, z=None):
-    s = f'left:{x}px;top:{y}px'
-    if w: s += f';--w:{w}px'
-    if z: s += f';z-index:{z}'
-    return s
-
-def duo(*imgs):
-    return '<span class="w-duo">' + ''.join(f'<img alt="" src="{i}">' for i in imgs) + '</span>'
-
-def notif(title, sub, when='зараз', glass=True):
-    return (f'<div class="w w-notif{" w-glass" if glass else ""}"><span class="logo"><img alt="" src="assets/logo-white.svg"></span>'
-            f'<div class="min-w-0 flex-1"><div class="flex justify-between gap-[8px]"><small>Roddi Health</small><small class="!normal-case !tracking-normal">{when}</small></div>'
-            f'<b>{title}</b><span>{sub}</span></div></div>')
-
-# ---- scenes: 560×440 compositions built from the same components as the hero phone screen ----
-# (.ip-card, .ip-sec, .ip-next / .ip-nc / .ip-ni, .ip-task / .ip-tc, .ip-pa, .ip-stack: assets/app-home.css;
-#  the few .fx-* extras: assets/features-pin.css)
-H = 'assets/home/'
-
-def sec(title, count):
-    return f'<div class="ip-sec"><span><img alt="" src="{H}sun.svg"><b>{title}</b></span><em>{count}</em></div>'
-
-def pa(name):
-    return f'<img alt="" class="ip-pa" src="{H}{name}">'
-
-def stack(*names):
-    return '<span class="ip-avs ip-stack">' + ''.join(pa(n) for n in names) + '</span>'
-
-def trow(time, title, sub, right=''):
-    return f'<div class="ip-task"><b class="ip-tm">{time}</b><div class="ip-tc"><div><b>{title}</b><span>{sub}</span></div>{right}</div></div>'
-
-def nextb(time, label, badge, who, sub, btn):
-    return (f'<div class="ip-next"><b class="ip-tm ip-tm1">{time}</b><div class="ip-nc"><div class="ip-nt"><b>{label}</b>'
-            f'<span class="ip-badge"><img alt="" src="{H}timer.svg">{badge}</span></div>'
-            f'<div class="ip-ni"><div class="ip-nw"><div><b>{who}</b><span>{sub}</span></div></div>'
-            f'<div class="ip-start"><b>{btn}</b><span><img alt="" src="{H}chev-dark.svg"></span></div></div></div></div>')
-
-def nextcard(label, badge, who, sub, btn):
-    """The next-step card on its own, as in the app (the same parts as the hero phone, .ip-v2 in app-home.css)."""
-    return (f'<div class="fx fx-next ip-v2" style="{at(14, 14, 280, 2)}"><div class="ip-nc"><div class="ip-nt"><b>{label}</b>'
-            f'<span class="ip-badge"><img alt="" src="{H}timer.svg">{badge}</span></div>'
-            f'<div class="ip-ni"><div class="ip-nw"><span class="ip-plus"><i></i><i></i><b>+3</b></span><div><b>{who}</b><span>{sub}</span></div></div>'
-            f'<div class="ip-start"><b>{btn}</b><span><img alt="" src="{H}chev-dark.svg"></span></div></div></div></div>')
-
-MOOD_CAL = ('<svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">'
-            '<path d="M11 20H6a2.5 2.5 0 0 1-2.5-2.5v-10A2.5 2.5 0 0 1 6 5h12a2.5 2.5 0 0 1 2.5 2.5V11"/><path d="M8 3v4M16 3v4M3.5 10h17"/>'
-            '<path d="M17 21.2s-3.6-2-3.6-4.4a1.9 1.9 0 0 1 3.6-.9 1.9 1.9 0 0 1 3.6.9c0 2.4-3.6 4.4-3.6 4.4z"/></svg>')
-MOOD_GO = '<svg aria-hidden="true" class="fx-mood-go" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg>'
-
-def moodcard(title, days, moods):
-    cells = ''.join(f'<span><small>{d}</small><i><img alt="" src="{H}mood-{m}.png"></i></span>' for d, m in zip(days, moods))
-    return (f'<div class="ip-card fx fx-mood" style="{at(178, 268, 372, 3)}"><div class="fx-mood-h">{MOOD_CAL}<b>{title}</b>{MOOD_GO}</div>'
-            f'<div class="fx-mood-row">{cells}</div></div>')
-
-def card(x, y, w, z, inner, cls=''):
-    return f'<div class="ip-card fx {cls}" style="{at(x, y, w, z)}">{inner}</div>'
-
-def li(text, on=False):
-    mark = CHECK if on else ''
-    return f'<div class="fx-li"><span class="fx-dot{" on" if on else ""}">{mark}</span>{text}</div>'
+def shot(name, x, y, w, z, cls=''):
+    iw, ih = SHOTS[name]
+    return (f'<div class="fx fx-shot{cls}" style="left:{x}px;top:{y}px;--w:{w}px;z-index:{z}">'
+            f'<img alt="" loading="lazy" src="assets/app-ui/uk/{name}.webp" width="{iw}" height="{ih}"></div>')
 
 def scene_reminders():
-    return (nextcard('Наступний крок:', 'через 18:23 хв', 'Мартін, Арчі, Андрійко', '3 тварини · 4 задачі', 'Розпочати')
-      + f'<div style="{at(190, 334, 340, 3)}">{notif("Час дати Мелоксикам 💊", "Мартін · 0,05 мл")}</div>'
-      + card(372, 56, 178, 3, '<b class="fx-t">Курс антибіотика</b><span class="fx-s">день 6 з 10 · Арчі</span>'
-             '<div class="w-seg-week"><i></i><i></i><i></i><i></i><i></i><i></i><i class="off"></i><i class="off"></i><i class="off"></i><i class="off"></i></div>'))
+    return shot('next', 16, 16, 316, 2) + shot('row-med', 276, 244, 270, 3, ' fx-row') + shot('course', 40, 326, 330, 2)
 
 def scene_state():
-    chart = f"""<div class="relative mt-[14px]">
-    <svg viewBox="0 0 328 110" class="block h-[110px] w-full overflow-visible" aria-hidden="true">
-      <defs><linearGradient id="fp-wg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a5fba" stop-opacity=".22"/><stop offset="1" stop-color="#2a5fba" stop-opacity="0"/></linearGradient></defs>
-      <g stroke="#eef0f6" stroke-width="1"><path d="M0 20H328M0 60H328M0 100H328"/></g>
-      <path d="M0 78 C30 78 40 64 70 66 S110 88 140 80 S190 46 222 50 S280 30 328 24 L328 110 L0 110 Z" fill="url(#fp-wg)"/>
-      <path d="M0 78 C30 78 40 64 70 66 S110 88 140 80 S190 46 222 50 S280 30 328 24" fill="none" stroke="#2a5fba" stroke-width="2.8" stroke-linecap="round"/>
-      <circle cx="222" cy="50" r="9" fill="#2a5fba" fill-opacity=".16"/><circle cx="222" cy="50" r="4.5" fill="#fff" stroke="#2a5fba" stroke-width="2.6"/>
-    </svg>
-    <span class="w-tip" style="left:67.7%;top:38%">Пт · 337 г</span>
-  </div>"""
-    faces = ''.join(f'<span><i class="{c}">{e}</i>{d}</span>' for e, c, d in [('😊', 'ok', 'Пн'), ('😊', 'ok', 'Вт'), ('😐', '', 'Ср'), ('🤧', 'bad', 'Чт'), ('😐', '', 'Пт'), ('😊', 'ok', 'Сб'), ('', 'empty', 'Нд')])
-    return (card(20, 20, 352, 2, f'<div class="fx-top"><span class="fx-h"><img alt="" src="{H}sun.svg">Вага · Мартін</span><span class="fx-chip">+3 г за тиждень</span></div>'
-                 '<div class="w-big mt-[10px]">338 <small>г</small></div><div class="w-seg"><span class="on">Тиждень</span><span>Місяць</span><span>Рік</span></div>' + chart)
-      + moodcard('Самопочуття за тиждень', ['Пн', 'Вт', 'Ср', 'Чт', 'Пт', 'Сб', 'Нд'], ['good', 'bad', 'meh', 'meh', 'good', 'bad', 'good'])
-      + f'<div class="w w-glass" style="{at(396, 116, 154, 4)};padding:12px 14px"><span class="text-[11px] font-semibold text-[#8a90a8]">Нотатка · Чт</span><b class="mt-[3px] block text-[13px] leading-[1.3]">Чхав зранку, апетит нормальний 🤧</b></div>')
+    return shot('weight-chart', 14, 14, 350, 2) + shot('weight', 290, 204, 262, 3) + shot('note', 14, 204, 262, 3) + shot('mood', 180, 306, 366, 4)
 
 def scene_vet():
-    return (card(16, 12, 336, 2, sec('Візит · завтра', '11:00')
-                 + trow('11:00', 'Огляд у ветеринара', 'Мартін · клініка «Хвостик»', pa('pet-martin.png'))
-                 + '<p class="fx-cap">Взяти на прийом</p><div class="fx-list">'
-                 + li('Історія ліків за місяць', True) + li('Графік ваги', True) + li('Спитати про курс') + '</div>')
-      + card(298, 262, 254, 3, '<div class="fx-top"><span class="fx-h">Історія Мартіна</span><span class="fx-chip">12 записів</span></div>'
-             '<div class="w-tl"><div style="--c:#2a5fba"><small>28 жовтня</small><b>Огляд · легка інфекція</b><span>Антибіотик на 10 днів</span></div>'
-             '</div>'))
+    return shot('visit', 10, 12, 300, 2) + shot('report', 298, 184, 256, 3)
 
 def scene_notes():
-    return (card(16, 22, 344, 2, f'<div class="w-search">{svg("<circle cx=\'11\' cy=\'11\' r=\'7\'/><path d=\'M20 20l-3.5-3.5\'/>", 16, 2.4)}<b>алергія</b><span class="ml-auto text-[11px]">3 збіги</span></div>'
-                 + trow2('Алергія на кедр', 'Особливість · Арчі', pa('pet-andriyko.png'))
-                 + trow2('Лише паперовий наповнювач', 'Нотатка · Мартін · 3 лист', pa('pet-martin.png')))
-      + card(300, 232, 250, 3, f'<div class="w-pet"><img alt="" src="{ARCHIE}"><div><b>Арчі</b><span>Хом’як · 11 місяців</span></div></div>'
-             '<div class="w-tags"><span class="warn">Алергія на кедр</span><span>Боїться пилососа</span></div>')
-      + f'<div class="w w-glass" style="{at(386, 100, 154, 4)};padding:12px 14px"><span class="text-[11px] font-semibold text-[#8a90a8]">Профілі</span>'
-        f'<div class="mt-[6px] flex -space-x-[8px]"><img alt="" class="size-[30px] rounded-full ring-2 ring-white" src="{MARTIN}"><img alt="" class="size-[30px] rounded-full ring-2 ring-white" src="{ARCHIE}"><img alt="" class="size-[30px] rounded-full ring-2 ring-white" src="{SKY}"></div><b class="mt-[6px] block text-[13px]">3 улюбленці</b></div>')
-
-def trow2(title, sub, right):
-    return f'<div class="ip-tc fx-res"><div><b>{title}</b><span>{sub}</span></div>{right}</div>'
+    return (shot('search', 14, 16, 330, 2) + shot('notes', 14, 68, 330, 2) + shot('pet-archie', 282, 208, 268, 3)
+            + shot('care', 212, 280, 336, 4))
 
 SCENES = [scene_reminders, scene_state, scene_vet, scene_notes]
 
@@ -186,7 +101,7 @@ def english(html):
             raise SystemExit(f'No English for: {t!r} (add it to tools/features-en.json)')
         return m.group(0).replace(t, EN[t])
     html = re.sub(r'>([^<>]+)<', node, html)
-    return html.replace('src="assets/', 'src="../assets/')
+    return html.replace('src="assets/app-ui/uk/', 'src="assets/app-ui/en/').replace('src="assets/', 'src="../assets/')
 
 def put_section(page, html, prefix=''):
     """Swap the features block, its stylesheet and its script in a page."""
