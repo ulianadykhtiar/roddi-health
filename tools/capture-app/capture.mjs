@@ -60,7 +60,8 @@ const seed = async (visit) => {
 const dict = JSON.parse(fs.readFileSync(new URL('./en.json', import.meta.url), 'utf8'));
 const translate = async () => { const m = await page.evaluate((dict) => { const miss = []; const it = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT); while (it.nextNode()) { const t = it.currentNode; const k = t.data.trim(); if (!/[а-яіїєґ]/i.test(k) || ['SCRIPT', 'STYLE', 'NOSCRIPT'].includes(t.parentElement?.tagName)) continue; if (dict[k]) t.data = t.data.replace(k, dict[k]); else miss.push(k); } return miss; }, dict); return m; };
 const go = async (url, lang, prep) => { await page.goto(APP + url, { waitUntil: 'load' }); await page.waitForFunction(() => document.body.innerText.trim().length > 40 && [...document.images].every((i) => i.complete), { timeout: 20000 }); await page.evaluate(() => document.fonts.ready.then(() => 1)); await new Promise((r) => setTimeout(r, 700)); if (prep) await prep(); if (lang === 'en') return translate(); return []; };
-const save = (name, buf) => execFileSync('cwebp', ['-quiet', '-q', '84', '-alpha_q', '90', '-m', '6', '-o', path.join(OUT, name + '.webp'), '--', '-'], { input: buf });
+const ONLY = process.env.ONLY?.split(',');   // ONLY=weight,mood — перезберегти лише ці знімки
+const save = (name, buf) => (!ONLY || ONLY.includes(name)) && execFileSync('cwebp', ['-quiet', '-q', '84', '-alpha_q', '90', '-m', '6', '-o', path.join(OUT, name + '.webp'), '--', '-'], { input: buf });
 const full = async (name) => save(name, await page.screenshot());
 /** карта: лист із текстом → найближчий предок із білим/синім тлом і заокругленням ≥ r */
 const card = async (name, ua, { minW = 300, r = 14, lift = 0, any = false } = {}) => {
@@ -101,16 +102,21 @@ await card('next', t('Наступний крок:'), { minW: 200, any: true });
 await seed(true);
 await go('/today', L);
 await card('visit', t('Завтра візит до лікаря · 11:00'));
-await go('/calendar', L);
+// Іконка ваг: нова об'ємна (scale.svg) на білій плашці, як у ліків і візиту. Коли вона з'явиться в застосунку, цю підміну приберіть
+const scale = fs.readFileSync(new URL('./scale.svg', import.meta.url), 'utf8');
+await go('/calendar', L, () => page.evaluate((svg) => {
+  let el = [...document.querySelectorAll('*')].find((e) => !e.children.length && e.textContent === 'Вага 338 г');
+  const tile = () => [...el.children].find((c) => { const b = c.getBoundingClientRect(); return b.width === b.height && b.width > 36 && b.width < 50; });
+  while (!tile()) el = el.parentElement;
+  const t = tile(); t.innerHTML = svg; t.style.backgroundColor = '#fff';
+  Object.assign(t.style, { display: 'flex', alignItems: 'center', justifyContent: 'center' });
+}, scale));
 await card('row-med', t('Мелоксикам 0,05 мл'), row);
 await card('row-weight', t('Вага 338 г'), row);
 await card('row-vet', t('Огляд у ветеринара'), row);
 await go('/pet/martin', L);
-await card('weight', t('Вага'));
 await card('mood', t('Самопочуття за тиждень'));
 await card('care', t('Догляд і особливості'));
-await go('/pet/martin', L, () => click('Історія'));
-await card('note', t('Чхав зранку, апетит нормальний'));
 await go('/treatment/t1', L);
 await card('course', t('День 6 з 10'));
 await go('/pets', L);
@@ -132,6 +138,19 @@ await card('search', query, { minW: 250, r: 6 });
 // Звіт для лікаря
 await go('/today', L, async () => { await click('Підготувати звіт'); await click('Переглянути звіт'); });
 await card('report', t('Ліки дано'));
+
+// Поточна вага. Для лендингу: без підпису про минуле зважування, а приріст великою пілюлею «↑ 3 г» зі шторки «Зважити»
+await go('/pet/martin', L, async () => {
+  await click('Додати'); await page.type('[aria-label="Вага в грамах"]', '341'); await sleep(800);
+  await page.evaluate(() => {
+    const leaf = (x) => [...document.querySelectorAll('*')].find((e) => !e.children.length && e.textContent === x);
+    const chip = document.querySelector('[aria-label^="Більше на 3 "]').cloneNode(true); chip.style.margin = '0 0 0 4px';
+    const line = leaf('Зараз').parentElement; line.nextElementSibling.remove(); line.style.alignItems = 'center'; line.append(chip);
+    let c = line; while (parseFloat(getComputedStyle(c).borderTopLeftRadius) < 14) c = c.parentElement;
+    c.style.width = '290px';
+  });
+});
+await card('weight', t('Вага'), { minW: 280 });
 
 // Графік «Динаміка ваги» у шторці «Зважити»: сьогоднішні 338 г саме вводяться, тож їхнього запису ще немає.
 // Останнім: цей запис видаляється зі сховища, а інші картки його показують
