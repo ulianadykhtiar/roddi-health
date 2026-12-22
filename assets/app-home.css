@@ -605,3 +605,8 @@ header .stage.hero-p { -webkit-mask-image: linear-gradient(180deg, #000 71%, tra
 .ip-fab { position: absolute; right: 16px; bottom: 22px; z-index: 5; display: grid; place-items: center; width: 62px; height: 62px; border-radius: 50%;
           background: linear-gradient(180deg, #3a72cf, #2557b8); box-shadow: 0 8px 20px rgba(37,87,184,.35); }
 .ip-fab img { width: 22px; height: 22px; }
+
+/* Hero: real captures of the app (tools/capture-app) inside the phone and on the floating cards. */
+.ip-shot > img:first-child { position: absolute; inset: 0; width: 402px; height: 874px; }
+.hc.hc-shot { padding: 8px; border-radius: 22px; }
+.hc-shot img { display: block; width: 276px; max-width: none; height: auto; }

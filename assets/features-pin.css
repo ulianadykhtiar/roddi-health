@@ -218,3 +218,7 @@
   .fx-mood-row i { width: 100%; max-width: 40px; height: auto; aspect-ratio: 1; border-radius: 10px; }
   .fx-mood-row img { width: 55%; height: auto; }
 }
+
+/* Scenes made of real app captures (assets/app-ui, tools/capture-app). */
+.fx-shot img { display: block; width: 100%; height: auto; }
+.fx-row { padding: 8px; border-radius: 20px; background: #fff; }

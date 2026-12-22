@@ -32,6 +32,12 @@
 
 Його будує `tools/build-features.py` з готових віджетів у самому скрипті, а англійський текст береться з `tools/features-en.json`. Скрипт вставляє блок в `index.html` і `en/index.html`, тож HTML цього блоку руками не правте, а змінюйте скрипт і запускайте `python3 tools/build-features.py`. Фони карток (`assets/features/soft-1..4.jpg`) малює `tools/make-feature-backgrounds.py`. Закріплення секції й ефект стопки карток — у `assets/features-pin.css` і `assets/features-pin.js`.
 
+## Екрани застосунку на головній
+
+Телефон і картки в hero та сцени блоку «Що вміє Roddi Health» — справжні компоненти застосунку, зняті скриптом `tools/capture-app/capture.mjs` у `assets/app-ui/uk` і `/en`. Руками їх не малюйте: змінився дизайн застосунку — перезніміть (інструкція на початку скрипту). Розташування карток у сценах задає `shot(...)` у `tools/build-features.py`.
+
+`tools/build_en.py` застарів (повертає старі favicon, OG і ламає переклади), тож не запускайте його для головної: `en/index.html` правте разом з `index.html`.
+
 ## Форми
 
 `FORMS_ENDPOINT` в `assets/forms.js` — адреса вебзастосунку Apps Script, що пише в Google Таблицю «Roddi Health — заявки» (вкладки Emails і Survey). Заявки з localhost теж потрапляють у Таблицю. Після зміни `google-apps-script.gs` код треба вставити в Apps Script і оновити наявне розгортання (Deploy → Manage deployments → Edit → New version), щоб адреса не змінилася. Колонка «Мова» (`uk`/`en`) береться з `lang` сторінки, з якої надіслана форма.
