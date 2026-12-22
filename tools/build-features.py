@@ -34,27 +34,48 @@ FEATURES = [
 
 # ---- scenes: 560×440 compositions of real app components ----
 # Captured from the running app by tools/capture-app/capture.mjs (sizes below are the app's own, in px).
-SHOTS = {'next': (274, 178), 'course': (370, 130), 'row-med': (282, 64), 'weight-chart': (362, 188), 'weight': (370, 133),
-         'mood': (370, 138), 'note': (370, 122), 'visit': (370, 366), 'report': (370, 347),
+SHOTS = {'next': (274, 178), 'course': (370, 130), 'row-med': (282, 64), 'weight-chart': (362, 188), 'weight': (290, 105),
+         'mood': (370, 138), 'visit': (370, 366), 'report': (370, 347),
          'search': (370, 48), 'notes': (370, 183), 'pet-archie': (370, 84), 'care': (370, 172)}
+SHOTS_V = 2  # raise after re-capturing, so browsers fetch the new pictures (hero cards in index.html: the same ?v=)
+FRAME = 8  # white frame around a calendar row (.fx-row padding)
 
-def shot(name, x, y, w, z, cls=''):
+# One grid for all scenes. Cards sit on the left or right edge of the 560×440 canvas and fill it top to bottom, so
+# the margins of the panel are equal. Neighbours are GAP apart or overlap by exactly OVER; the covered part must be empty.
+W, H, GAP, OVER = 560, 440, 12, 40
+
+def height(name, w):
     iw, ih = SHOTS[name]
-    return (f'<div class="fx fx-shot{cls}" style="left:{x}px;top:{y}px;--w:{w}px;z-index:{z}">'
-            f'<img alt="" loading="lazy" src="assets/app-ui/uk/{name}.webp" width="{iw}" height="{ih}"></div>')
+    return (w - 2 * FRAME) * ih / iw + 2 * FRAME if name == 'row-med' else w * ih / iw
+
+def width(name, h):
+    return h * SHOTS[name][0] / SHOTS[name][1]
+
+def shot(name, side, y, w, z):
+    iw, ih = SHOTS[name]
+    x = 0 if side == 'left' else W - w
+    return (f'<div class="fx fx-shot{" fx-row" if name == "row-med" else ""}" style="left:{x:.4g}px;top:{y:.4g}px;--w:{w:.4g}px;z-index:{z}">'
+            f'<img alt="" loading="lazy" src="assets/app-ui/uk/{name}.webp?v={SHOTS_V}" width="{iw}" height="{ih}"></div>')
 
 def scene_reminders():
-    return shot('next', 16, 16, 316, 2) + shot('row-med', 276, 244, 270, 3, ' fx-row') + shot('course', 40, 326, 330, 2)
+    row = H - height('row-med', 300)
+    course = row + OVER - height('course', 420)
+    return shot('next', 'right', 0, width('next', course - GAP), 1) + shot('course', 'left', course, 420, 2) + shot('row-med', 'right', row, 300, 3)
 
 def scene_state():
-    return shot('weight-chart', 14, 14, 350, 2) + shot('weight', 290, 204, 262, 3) + shot('note', 14, 204, 262, 3) + shot('mood', 180, 306, 366, 4)
+    mood = H - height('mood', 380)
+    weight = mood + OVER - height('weight', 270)
+    return shot('weight-chart', 'left', 0, width('weight-chart', weight - GAP), 1) + shot('weight', 'right', weight, 270, 3) + shot('mood', 'left', mood, 380, 2)
 
-def scene_vet():
-    return shot('visit', 10, 12, 300, 2) + shot('report', 298, 184, 256, 3)
+def scene_vet():  # the report's right half is empty, so the visit card covers it
+    return shot('visit', 'right', H - height('visit', 340), 340, 2) + shot('report', 'left', 0, 340, 1)
 
 def scene_notes():
-    return (shot('search', 14, 16, 330, 2) + shot('notes', 14, 68, 330, 2) + shot('pet-archie', 282, 208, 268, 3)
-            + shot('care', 212, 280, 336, 4))
+    notes = height('search', 340) + GAP
+    pet = notes + height('notes', 340) - OVER
+    care = pet + height('pet-archie', 268) + GAP
+    return (shot('search', 'left', 0, 340, 1) + shot('notes', 'left', notes, 340, 1) + shot('pet-archie', 'right', pet, 268, 3)
+            + shot('care', 'right', care, width('care', H - care), 2))
 
 SCENES = [scene_reminders, scene_state, scene_vet, scene_notes]
 

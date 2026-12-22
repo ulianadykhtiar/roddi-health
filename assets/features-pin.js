@@ -66,11 +66,15 @@
     });
   });
 
-  // Desktop: zoom each 560×440 scene to fit its card. Phones stack the widgets at full size (CSS).
+  // Zoom each 560×440 scene to its card, with at least 32px around it (tablets: 40px, any height).
+  // Phones stack the widgets at full size (CSS).
+  var composed = matchMedia('(min-width: 640px)');
   function fit() {
     root.querySelectorAll('.fp-scene').forEach(function (sc) {
-      var box = sc.parentElement, w = box.clientWidth - 24, h = box.clientHeight - 24;
-      sc.style.setProperty('--z', wide.matches ? Math.max(Math.min(w / 560, h / 440, 1.3), 0.4).toFixed(3) : 1);
+      var box = sc.parentElement, z = 1;
+      if (wide.matches) z = Math.min((box.clientWidth - 64) / 560, (box.clientHeight - 64) / 440, 1.3);
+      else if (composed.matches) z = (box.clientWidth - 80) / 560;
+      sc.style.setProperty('--z', Math.max(z, 0.4).toFixed(3));
     });
   }
 
