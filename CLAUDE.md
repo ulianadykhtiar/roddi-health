@@ -42,6 +42,8 @@
 
 `FORMS_ENDPOINT` в `assets/forms.js` — адреса вебзастосунку Apps Script, що пише в Google Таблицю «Roddi Health — заявки» (вкладки Emails і Survey). Заявки з localhost теж потрапляють у Таблицю. Після зміни `google-apps-script.gs` код треба вставити в Apps Script і оновити наявне розгортання (Deploy → Manage deployments → Edit → New version), щоб адреса не змінилася. Колонка «Мова» (`uk`/`en`) береться з `lang` сторінки, з якої надіслана форма.
 
+Коротка сторінка для поширення `/waitlist` (і `/en/waitlist`) збирається скриптом `tools/build-waitlist.py`: тексти й бонус правте в ньому, не в HTML. Відео в телефоні (перші три екрани онбордингу) записує `tools/capture-app/onboarding.mjs`: змінився онбординг — перезапишіть і підвищіть `VIDEO_V`. У Таблиці її заявки мають `waitlist` у колонці «Форма». Щоб бачити канал, додавайте до посилання `?utm_source=…`.
+
 ## SEO, швидкість і пошук через ШІ
 
 - `llms.txt` і `llms-full.txt` збирає `tools/build-llms.py` зі статей і FAQ (руками не правте, CI перевіряє). Після кожної нової статті запускайте скрипт.

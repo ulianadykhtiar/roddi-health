@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<!-- Built by tools/build-waitlist.py: edit the texts there. -->
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Join the waitlist · Roddi Health</title>
+  <meta name="description" content="A health app for rats, hamsters, guinea pigs and other small pets. Leave your email to get early access and a bonus for the waitlist.">
+  <meta name="robots" content="noindex, follow">
+  <link rel="canonical" href="https://roddihealth.app/en/waitlist">
+  <link rel="alternate" hreflang="uk" href="https://roddihealth.app/waitlist">
+  <link rel="alternate" hreflang="en" href="https://roddihealth.app/en/waitlist">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Roddi Health">
+  <meta property="og:title" content="Join the waitlist · Roddi Health">
+  <meta property="og:description" content="A health app for rats, hamsters, guinea pigs and other small pets. Leave your email to get early access and a bonus for the waitlist.">
+  <meta property="og:url" content="https://roddihealth.app/en/waitlist">
+  <meta property="og:image" content="https://roddihealth.app/assets/og-en-v4.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=blue2">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png?v=2">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=2">
+  <meta name="theme-color" content="#0768ce">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/onest-cyrillic-400.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/onest-latin-400.woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/fonts/fonts.css?v=1">
+  <link rel="stylesheet" href="/assets/tailwind.css?v=blue4">
+  <link rel="stylesheet" href="/assets/styles.css?v=blue2">
+  <script src="/assets/clarity.js?v=blue1" defer></script>
+  <link rel="stylesheet" href="/assets/theme.css?v=blue1">
+  <link rel="stylesheet" href="/assets/app-home.css?v=hero67">
+  <link rel="stylesheet" href="/assets/pages.css?v=blue1">
+  <link rel="stylesheet" href="/assets/waitlist.css?v=1">
+</head>
+<body class="page-soft wl">
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="wl-panel soft-grad soft-grad--three">
+  <header class="wl-top">
+    <a href="/en" class="wl-logo" aria-label="Roddi Health — home"><img alt="" src="/assets/logo-mauve.svg?v=blue2" width="38" height="38"><span class="ff-montserrat">roddi<br>health</span></a>
+    <div class="wl-lang" role="group" aria-label="Page language"><a href="/waitlist" class="wl-lang-opt" lang="uk" hreflang="uk">UA</a><span class="wl-lang-opt is-active" lang="en" aria-current="true">EN</span></div>
+  </header>
+  <main id="main" class="wl-main">
+    <div class="wl-text">
+      <p class="wl-badge">Launching soon</p>
+      <h1>Your rodent’s health, all in&nbsp;one app</h1>
+      <p class="wl-lead">Medication, weight, wellbeing and vet visits. For rats, hamsters, guinea pigs and other small pets.</p>
+      <p class="wl-ask">Leave your email. We’ll write as soon as the app launches, and you’ll be among the first to get access.</p>
+      <form data-signup data-form="waitlist" novalidate class="wl-form">
+        <div class="signup">
+          <img alt="" class="wl-mail" src="/assets/formkitemail.svg" width="24" height="21">
+          <input type="email" name="email" autocomplete="email" inputmode="email" required placeholder="Your email" aria-label="Your email">
+          <button class="btn btn-navy">Get early access</button>
+        </div>
+        <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" class="wl-trap">
+        <p class="form-msg" role="status" aria-live="polite" hidden></p>
+        <label class="consent"><input type="checkbox" required><span>I agree to receive emails about the launch, app news and useful tips. <a href="/en/privacy" target="_blank" rel="noopener">Privacy Policy</a></span></label>
+      </form>
+      <div class="wl-bonus">
+        <img alt="" src="/assets/email-mascot-party.png" width="620" height="511">
+        <div><h2>A bonus for the waitlist</h2><p>Everyone who signs up before the launch gets it. We’ll reveal what it is by email. And the app is free during the beta.</p></div>
+      </div>
+      <a class="wl-more" href="/en">More about Roddi Health</a>
+    </div>
+    <div class="wl-art" aria-hidden="true">
+      <div class="ip-body wl-phone"><i class="ip-sb ip-s1"></i><i class="ip-sb ip-s2"></i><i class="ip-sb ip-s3"></i><i class="ip-sb ip-s4"></i><div class="ip-screen"><video class="wl-video" src="/assets/app-ui/en/onboarding.mp4?v=1" poster="/assets/app-ui/en/onboarding.webp?v=1" width="804" height="1748" muted loop autoplay playsinline preload="auto"></video><img alt="" class="ip-status" src="/assets/home/status-bar.svg"><i class="ip-isl"></i><i class="ip-gl"></i></div></div>
+    </div>
+  </main>
+</div>
+<script>
+  // This page has no language dialog (the link already picks the language). Remember it, so the next page does not ask either.
+  document.querySelector('form[data-signup]').addEventListener('submit', function () {
+    try { if (!localStorage.getItem('roddi:lang')) localStorage.setItem('roddi:lang', document.documentElement.lang); } catch (e) {}
+  });
+  // The app video: a still first frame for people who asked for less motion.
+  (function () {
+    var v = document.querySelector('.wl-video'), calm = matchMedia('(prefers-reduced-motion: reduce)');
+    function sync() { if (calm.matches) { v.pause(); v.currentTime = 0; } else { var p = v.play(); if (p) p.catch(function () {}); } }
+    sync(); calm.addEventListener('change', sync);
+  })();
+</script>
+<script src="/assets/forms.js?v=3"></script>
+</body>
+</html>
