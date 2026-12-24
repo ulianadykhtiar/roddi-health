@@ -34,7 +34,7 @@
   <link rel="stylesheet" href="/assets/theme.css?v=blue1">
   <link rel="stylesheet" href="/assets/app-home.css?v=hero67">
   <link rel="stylesheet" href="/assets/pages.css?v=blue1">
-  <link rel="stylesheet" href="/assets/waitlist.css?v=1">
+  <link rel="stylesheet" href="/assets/waitlist.css?v=2">
 </head>
 <body class="page-soft wl">
 <a class="skip-link" href="#main">Skip to content</a>
@@ -66,7 +66,7 @@
       <a class="wl-more" href="/en">More about Roddi Health</a>
     </div>
     <div class="wl-art" aria-hidden="true">
-      <div class="ip-body wl-phone"><i class="ip-sb ip-s1"></i><i class="ip-sb ip-s2"></i><i class="ip-sb ip-s3"></i><i class="ip-sb ip-s4"></i><div class="ip-screen"><video class="wl-video" src="/assets/app-ui/en/onboarding.mp4?v=1" poster="/assets/app-ui/en/onboarding.webp?v=1" width="804" height="1748" muted loop autoplay playsinline preload="auto"></video><img alt="" class="ip-status" src="/assets/home/status-bar.svg"><i class="ip-isl"></i><i class="ip-gl"></i></div></div>
+      <div class="ip-body wl-phone"><i class="ip-sb ip-s1"></i><i class="ip-sb ip-s2"></i><i class="ip-sb ip-s3"></i><i class="ip-sb ip-s4"></i><div class="ip-screen"><video class="wl-video" src="/assets/app-ui/en/onboarding.mp4?v=2" poster="/assets/app-ui/en/onboarding.webp?v=2" width="804" height="1748" muted loop autoplay playsinline preload="auto"></video><img alt="" class="ip-status" src="/assets/home/status-bar.svg"><i class="ip-isl"></i><i class="ip-gl"></i></div></div>
     </div>
   </main>
 </div>
@@ -78,7 +78,10 @@
   // The app video: a still first frame for people who asked for less motion.
   (function () {
     var v = document.querySelector('.wl-video'), calm = matchMedia('(prefers-reduced-motion: reduce)');
-    function sync() { if (calm.matches) { v.pause(); v.currentTime = 0; } else { var p = v.play(); if (p) p.catch(function () {}); } }
+    function sync() { if (calm.matches) { v.pause(); } else { var p = v.play(); if (p) p.catch(function () {}); } }
+    // The loop point is in the middle of the first screen; start where that screen appears, so its first showing is as long as the others.
+    function start() { if (v.currentTime < 1) v.currentTime = v.duration - 2.45; }
+    if (v.readyState) start(); else v.addEventListener('loadedmetadata', start, { once: true });
     sync(); calm.addEventListener('change', sync);
   })();
 </script>

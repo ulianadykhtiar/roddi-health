@@ -10,8 +10,9 @@ Styles: assets/waitlist.css (raise CSS_V after changing it).
 import pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-CSS_V = 1
-VIDEO_V = 1   # raise after re-recording: node tools/capture-app/onboarding.mjs uk|en
+CSS_V = 2
+VIDEO_V = 2   # raise after re-recording: node tools/capture-app/onboarding.mjs uk|en
+VIDEO_START = 2.45   # «старт» printed by that script: seconds before the end where the first screen appears
 
 COPY = {
     'uk': dict(
@@ -138,7 +139,10 @@ def page(lang):
   // The app video: a still first frame for people who asked for less motion.
   (function () {{
     var v = document.querySelector('.wl-video'), calm = matchMedia('(prefers-reduced-motion: reduce)');
-    function sync() {{ if (calm.matches) {{ v.pause(); v.currentTime = 0; }} else {{ var p = v.play(); if (p) p.catch(function () {{}}); }} }}
+    function sync() {{ if (calm.matches) {{ v.pause(); }} else {{ var p = v.play(); if (p) p.catch(function () {{}}); }} }}
+    // The loop point is in the middle of the first screen; start where that screen appears, so its first showing is as long as the others.
+    function start() {{ if (v.currentTime < 1) v.currentTime = v.duration - {VIDEO_START}; }}
+    if (v.readyState) start(); else v.addEventListener('loadedmetadata', start, {{ once: true }});
     sync(); calm.addEventListener('change', sync);
   }})();
 </script>

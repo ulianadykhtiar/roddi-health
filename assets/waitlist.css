@@ -31,7 +31,7 @@
 .wl-more:hover { color: #0f0f11; }
 
 /* The app video in the iPhone 17 Pro frame of the home page hero (.ip-* in app-home.css, 430×902, scaled by --s).
-   The phone rises from the bottom edge of the panel, cut just below the page dots so all the text stays visible. */
+   Phones and tablets: it rises from the bottom edge of the panel, cut just below the page dots so all the text stays visible. */
 .wl-art { --s: .744; position: relative; justify-self: center; align-self: end; width: calc(430px * var(--s)); height: calc(786px * var(--s)); }
 .wl-phone { transform: scale(var(--s)); }
 .wl-phone .ip-status { filter: brightness(0); }
@@ -39,9 +39,10 @@
 @media (max-width: 385px) { .wl-art { --s: .66; } }
 @media (max-width: 347px) { .wl-art { --s: .59; } }
 
+/* Wide screens: the whole phone, centred on the text beside it. */
 @media (min-width: 1024px) {
   .wl-top { padding: 28px 40px 0; }
-  .wl-main { grid-template-columns: minmax(0, 1fr) 420px; gap: 64px; padding: 24px 40px 0; }
-  .wl-text { padding-bottom: 40px; }
-  .wl-art { --s: .87; }
+  .wl-main { grid-template-columns: minmax(0, 1fr) 420px; gap: 64px; padding: 16px 40px 40px; }
+  .wl-art { --s: .8; align-self: center; height: calc(902px * var(--s)); }
 }
+@media (min-width: 1024px) and (max-height: 860px) { .wl-art { --s: .7; } }
