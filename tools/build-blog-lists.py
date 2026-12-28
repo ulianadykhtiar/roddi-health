@@ -1,13 +1,15 @@
 #!/usr/bin/env python3
-"""Refreshes the two blog lists that build_en.py normally writes, without touching anything else.
+"""Refreshes the generated parts of the two blog pages, without touching anything else.
 
     python3 tools/build-blog-lists.py
 
 blog.html and en/blog.html each carry
   * the post list for bots without JavaScript (between posts:start and posts:end), and
-  * an ItemList in the page's structured data (inside seo:start / seo:end).
+  * an ItemList in the page's structured data (inside seo:start / seo:end), and
+  * the animal filter and the article count as they look before any filtering. The page script draws
+    both again; having them in the HTML keeps the page from jumping while it loads.
 build_en.py rebuilds whole English pages and must not be run right now, so this script
-updates only these two lists from assets/blog-posts.js, assets/blog-posts.en.js and
+updates only these parts from assets/blog-posts.js, assets/blog-posts.en.js and
 assets/blog-articles.js. Run it after adding or removing a card or an article.
 Differences from build_en.py: each static card says it is an article on an external site,
 and both ItemLists (and the English bot list) also include our own articles. Running build_en.py would undo both,
@@ -68,6 +70,36 @@ def articles_html(lang):
                    % (esc(a['url']), esc(a['title']), esc(a['excerpt'])) for a in articles[lang])
 
 
+def filters(lang):
+    """The filter buttons and the count, the same markup renderChips() and render() produce."""
+    js = (ROOT / 'assets/blog-posts.js').read_text(encoding='utf-8')
+    if lang == 'uk':
+        labels = dict(re.findall(r"\{ key: '([^']*)',\s*label: '([^']*)'", js))
+    else:
+        en_js = (ROOT / 'assets/blog-posts.en.js').read_text(encoding='utf-8')
+        block = re.search(r'var LABELS = \{(.*?)\};', en_js, re.S).group(1)
+        labels = {a or b: label for a, b, label in re.findall(r"(?:'([^']+)'|(\w+)): '([^']*)'", block)}
+    animals = [a['rodent'] for a in articles[lang]]
+    animals += re.findall(r"rodent: '([^']*)'", js[js.index('var BLOG_POSTS'):])
+    assert labels and len(animals) == len(articles[lang]) + len(posts[lang]) and set(animals) <= set(labels)
+    total = len(animals)
+    rows = [('all', {'uk': 'Усі тварини', 'en': 'All animals'}[lang], total)]
+    rows += [(k, label, animals.count(k)) for k, label in labels.items()]
+    chips = ''.join(
+        '<button type="button" class="chip" data-r="%s" aria-pressed="%s"%s>%s<span class="chip-n">%d</span></button>'
+        % (k, 'true' if k == 'all' else 'false', '' if n or k == 'all' else ' disabled', esc(label), n)
+        for k, label, n in rows)
+    if lang == 'uk':
+        word = 'статей'
+        if total % 10 == 1 and total % 100 != 11:
+            word = 'стаття'
+        elif 2 <= total % 10 <= 4 and not 12 <= total % 100 <= 14:
+            word = 'статті'
+    else:
+        word = 'article' if total == 1 else 'articles'
+    return chips, '%d %s' % (total, word)
+
+
 def item_list(lang):
     items = [(a['title'], BASE + '/' + a['url'].lstrip('/')) for a in articles[lang]]
     items += [(p['title'], p['url']) for p in posts[lang]]
@@ -83,6 +115,10 @@ def refresh(name, lang):
     else:
         assert len(EN_POSTS_RE.findall(s)) == 1, name
         s = EN_POSTS_RE.sub(lambda m: m.group(1) + articles_html(lang) + posts_html(lang), s)
+    chips, count = filters(lang)
+    for pattern, text in ((r'(<div id="blog-chips"[^>]*>).*?(</div>)', chips), (r'(<p id="blog-count"[^>]*>).*?(</p>)', count)):
+        s, n = re.subn(pattern, lambda m: m.group(1) + text + m.group(2), s, flags=re.S)
+        assert n == 1, name
     m = LD_RE.search(s)
     assert m, name
     data = json.loads(m.group(2).replace('<\\/', '</'))
