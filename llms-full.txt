@@ -72,12 +72,19 @@ Sources:
 - https://www.rspca.org.uk/adviceandwelfare/pets/rodents/chinchillas/health
 - https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/small-pets/chinchilla-health
 
-## Chinchilla health: teeth, fur, digestion and warning signs
+## Chinchilla health problems: teeth, digestion, fur and warning signs
 
 URL: https://roddihealth.app/en/blog/chinchillas/chinchilla-health
-Updated: 2026-11-16
+Updated: 2026-12-28
 
 Summary: A chinchilla’s teeth grow throughout life, so the core of its diet is unlimited hay, not sugary mixes. Saliva on the chin, a poorer appetite, weight loss or fewer droppings can mean mouth pain or digestive trouble. Chinchillas hide illness, so these signs are a reason to see a vet straight away.
+
+
+### Symptoms and what they may mean
+
+What you seePossible causeWet chin, dropping fooddental problemsFew or no droppings, not eatingpain, bad teeth, gut stasisDiarrhoea or soft droppingsdigestive upsetFur coming out in patchesstress, rough handling, illness or injury
+
+The same sign can come from different illnesses, so a vet has to find the cause.
 
 
 ### Why spotting problems early matters
@@ -321,6 +328,83 @@ Sources:
 - https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/small-pets/guinea-pig-health
 - https://kb.rspca.org.au/categories/companion-animals/other-pets/guinea-pigs/where-should-i-keep-my-guinea-pigs
 - https://www.petmd.com/exotic/guinea-pig-care-sheet
+
+## Guinea pig health problems: 8 common illnesses and their symptoms
+
+URL: https://roddihealth.app/en/blog/guinea-pigs/guinea-pig-health-problems
+Updated: 2026-12-28
+
+Summary: Common guinea pig health problems include dental disease, GI stasis, vitamin C deficiency, mites, respiratory infections, bumblefoot, bladder stones and ovarian cysts. The most important warning sign is a guinea pig that stops eating or leaves fewer droppings. This is an emergency: without treatment it can be fatal within 24–48 hours.
+
+
+### Symptoms and what they may mean
+
+What you seePossible causeNot eating, few or no droppingsGI stasis, pain, bad teethWet chin, dropping fooddental diseaseIntense itching, bald patchesmites, ringworm, in females also ovarian cystsSwollen joints, reluctance to movevitamin C deficiencySneezing, wheezing, runny noserespiratory infection, pneumoniaA red or sore footbumblefootBlood in the urine, squeaking when urinatingstones or another urinary problem
+
+The table is only a guide. The same sign can come from different illnesses, so a vet has to find the cause.
+
+
+### 1. Dental disease
+
+All of a guinea pig’s teeth keep growing, front and back. With too little hay, the cheek teeth wear unevenly, injure the tongue and cheeks and can even trap the tongue. The guinea pig is interested in food but doesn’t eat, drops pieces, drools and loses weight.
+
+You can’t see the cheek teeth at home, so a vet has to look, often under sedation. RSPCA Australia warns that advanced dental disease is rarely cured completely, while prevention is simple: plenty of hay and grass.
+
+
+### 2. GI stasis
+
+When a guinea pig eats too little, its gut slows down or stops. Pain, bad teeth, stress, dehydration or a lack of fibre can be behind it. According to PetMD, it can be fatal within 24–48 hours without treatment, so don’t wait until tomorrow. Read more in guinea pig not eating.
+
+
+### 3. Vitamin C deficiency
+
+Guinea pigs can’t make vitamin C themselves. Without it the joints swell, the coat gets worse, teeth loosen and wounds heal slowly. They need fresh vegetables every day and pellets made for guinea pigs. Signs and prevention are covered in scurvy in guinea pigs.
+
+
+### 4. Mites and skin
+
+RSPCA Australia says mites live on most guinea pigs and become a problem with stress or a poor diet. The itching can be so strong that a guinea pig tears its skin, and frantic scratching can sometimes trigger a seizure. Ringworm, infections and fur chewing also cause bald patches. A vet should choose the mite treatment.
+
+
+### 5. Respiratory infections
+
+Breathing problems most often come from an infection or pneumonia, less often from heart disease, stress or overheating. Signs: sneezing, wheezing, a runny nose, fast or heavy breathing. A guinea pig that struggles to breathe is an emergency.
+
+
+### 6. Bumblefoot
+
+This is an infection of the sole. The skin first reddens and swells slightly, then a large sore forms, and the infection can reach the bones. Wire floors, dirty bedding, long nails and a lack of vitamin C all contribute. Check the feet every week.
+
+
+### 7. Urinary stones
+
+A veterinary reference edited by Jörg Mayer and Thomas Donnelly calls stones a common problem in guinea pigs over four years old, especially females. They are usually made of calcium compounds and show up well on X-rays. Blood in the cage, frequent urination or squeaking while urinating calls for an urgent visit. If a guinea pig can’t pass urine at all, go immediately.
+
+
+### 8. Ovarian cysts
+
+According to RSPCA Australia, nearly all unspayed females have cysts by 3–4 years of age. Most do no harm unless they become very large. About a quarter produce hormones, which cause hair loss and changes in the skin and womb. Talk to your vet about whether spaying is needed.
+
+
+### Lumps, ears and eyes
+
+A lump can be an abscess, a blocked gland or a tumour, and many of these can be treated. Take a photo next to a coin so you can see whether it grows. A sore ear itches, turns red and smells bad, and in severe cases the guinea pig tilts its head and walks in circles. Eye problems develop fast, so show redness, weeping or cloudiness to a vet as soon as you can.
+
+
+### How to spot illness early
+- Every day, check appetite, the amount of droppings, eyes, nose and the area under the tail.
+- In warm weather, check twice a day that the rear end is clean and dry: dirt attracts flies, and flystrike is often fatal.
+- Every week, weigh your guinea pig and check its teeth, nails and feet.
+- See a vet once a year, even if your guinea pig is healthy.
+
+Sources:
+- https://kb.rspca.org.au/categories/companion-animals/other-pets/guinea-pigs/what-are-common-health-problems-in-guinea-pigs
+- https://kb.rspca.org.au/categories/companion-animals/other-pets/guinea-pigs/what-dental-problems-do-guinea-pigs-get
+- https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/small-pets/guinea-pig-health
+- https://www.rspca.org.uk/adviceandwelfare/pets/rodents/guineapigs/health
+- https://www.petmd.com/exotic/gi-stasis-in-guinea-pigs
+- https://www.petmd.com/exotic/conditions/cardiovascular/c_ex_gp_vitamin_c_deficiency
+- https://pmc.ncbi.nlm.nih.gov/articles/PMC7171464/
 
 ## Guinea pig not eating: what to do
 
@@ -582,6 +666,81 @@ Sources:
 - https://www.petmd.com/exotic/syrian-hamster-care-sheet
 - https://www.petmd.com/exotic/dwarf-hamster-care-sheet
 
+## Hamster health problems: 8 common illnesses and their symptoms
+
+URL: https://roddihealth.app/en/blog/hamsters/hamster-health-problems
+Updated: 2026-12-28
+
+Summary: Common hamster health problems include diarrhoea, overgrown teeth, cheek pouch, skin, breathing and eye problems, abscesses and tumours. Hamsters go downhill quickly and don’t show pain. If a hamster has diarrhoea, struggles to breathe, stops eating or sits hunched, see a vet the same day.
+
+
+### Symptoms and what they may mean
+
+What you seePossible causeWet fur under the tail, runny droppingsdiarrhoea, “wet tail”Drooling, eating less, weight lossovergrown teeth, cheek pouch problemsA cheek that stays full, or tissue hanging from the mouthimpacted or prolapsed cheek pouchBald patches, itching, scaly skinmites, ringworm, less often a tumour, kidney or gland diseaseSneezing, discharge, fast breathingirritation, lung infection or heart diseaseA hot, painful swellingabscessAn enlarged bellytumour, cyst or fluid from heart disease
+
+The table is only a guide. The same sign can come from different illnesses, so a vet has to find the cause.
+
+
+### 1. Diarrhoea and wet tail
+
+“Wet tail” is often used for any diarrhoea. Infections, parasites, stress or a sudden change of food can cause it. A hamster loses fluid quickly, so PetMD advises seeing a vet within 24 hours. Young hamsters aged 3–10 weeks are most at risk. Read more in wet tail in hamsters.
+
+
+### 2. Overgrown teeth
+
+A hamster’s teeth grow throughout life and wear down with gnawing. If one incisor breaks, the opposite one can overgrow. The hamster then drools, loses weight and stops eating, and an abscess may form on the face. Check the front teeth regularly and leave trimming to a vet.
+
+
+### 3. Cheek pouches
+
+Food can get stuck in a pouch and cause inflammation. Sometimes the pouch turns inside out and hangs from the mouth. Don’t push it back yourself: the tissue is delicate and easily damaged. According to vet Sarah Hart (Vet Help Direct), an impacted pouch is often cleaned under sedation or anaesthesia, and a prolapsed one sometimes needs surgery.
+
+
+### 4. Skin and fur
+
+Bald patches can come from mites, ringworm, rubbing on cage bars, a poor diet, or kidney or gland disease. In adult hamsters PDSA also mentions T-cell lymphoma, a skin cancer: fur falls out in patches and the hamster loses weight and energy. Ringworm can pass to people, so wash your hands after contact.
+
+Don’t mistake normal skin for disease: Syrian hamsters have scent glands on their flanks and dwarf hamsters have one on the belly. These are thicker, sometimes greasy patches of skin. If one becomes inflamed or bigger, show it to a vet.
+
+
+### 5. Breathing and heart
+
+Breathing trouble often points to a lung infection or heart disease, and the signs overlap. A runny nose and eyes are more typical of lung disease, a swollen belly of heart disease. Neither can wait. An occasional sneeze with no other changes can come from dust, smoke or air freshener.
+
+
+### 6. Eyes
+
+Conjunctivitis is caused by bacteria, injury, dust or bad teeth. A hamster’s eyes are fragile: rough handling, a fall, lifting by the scruff or an infection can make an eye come out of its socket. PDSA treats this as an emergency.
+
+
+### 7. Wounds and abscesses
+
+Wounds come from fights or sharp objects. A hot, painful swelling, an abscess, can then appear very quickly. A vet drains or removes it. Hamsters should live alone so that they don’t fight.
+
+
+### 8. Tumours
+
+Tumours are not unusual in hamsters, especially on the belly. PDSA says most are benign, but a new lump should still be checked: the earlier the diagnosis, the better the outlook.
+
+
+### What raises the risk
+
+Sugary fruit and treats lead to obesity and diabetes, and Russian dwarf hamsters are especially prone to diabetes. In the cold a hamster can slip into a dangerous state called torpor, and in the heat it can get heatstroke. PDSA advises a steady 18–21 °C. Fluffy “cotton” nesting is dangerous: it wraps around the legs and can block the gut.
+
+
+### How to spot illness early
+- Check every day that your hamster eats, drinks and is active in the evening.
+- Look at the fur under the tail: it should be dry.
+- Once a week, weigh your hamster and check its teeth, nails, skin and belly.
+- Don’t give medicines without a prescription: some antibiotics cause serious digestive disorders in hamsters.
+
+Sources:
+- https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/small-pets/hamsters-as-pets
+- https://vethelpdirect.com/vetblog/2020/08/06/does-my-hamster-need-the-vet/
+- https://www.petmd.com/exotic/condition/wet-tail-in-hamsters
+- https://www.petmd.com/exotic/hamster-care-sheet
+- https://www.rspca.org.uk/adviceandwelfare/pets/rodents/hamsters/health
+
 ## Wet tail in hamsters: symptoms and what to do
 
 URL: https://roddihealth.app/en/blog/hamsters/wet-tail-in-hamsters
@@ -734,10 +893,10 @@ Sources:
 - https://rspcavic.org/learn/caring-for-your-mice-and-rats/
 - https://education.nsw.gov.au/teaching-and-learning/animals-in-schools/animals-in-schools-species/mice/mice-environment
 
-## How to check a pet mouse’s health: daily check and warning signs
+## Mouse health problems: common illnesses, symptoms and daily check
 
 URL: https://roddihealth.app/en/blog/mice/pet-mouse-health-check
-Updated: 2026-11-16
+Updated: 2026-12-28
 
 Summary: Mice hide illness, so by the time symptoms are obvious a mouse is often already seriously ill. A short check every morning and evening helps you spot changes early: dull eyes, a ruffled coat, unusual breathing, weight loss or a mouse that sits apart from the others.
 
@@ -955,6 +1114,76 @@ Sources:
 - https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/small-pets/hamsters-as-pets
 - https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/small-pets/guinea-pigs-as-pets
 - https://pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/small-pets/ideal-environment-for-degus
+
+## Rat health problems: 6 common illnesses and their symptoms
+
+URL: https://roddihealth.app/en/blog/rats/rat-health-problems
+Updated: 2026-12-28
+
+Summary: The most common health problem in pet rats is respiratory disease, and the most common cancer is mammary tumours. Overgrown front teeth, mites, worms and obesity also occur. Rats hide pain, so sneezing, a new lump, weight loss or red staining around the eyes that keeps coming back is already a reason to see a vet.
+
+
+### Symptoms and what they may mean
+
+What you seePossible causeSneezing, sniffling, clicking sounds when breathingrespiratory infection, irritation from dust or ammoniaRed crusts around the eyes and nosestress or illness, often respiratoryA lump under the skintumour or abscessDrooling, weight loss, swollen faceovergrown incisors, tooth root abscessItching, bald patchesmites, allergy or fur chewed by a cage-mateHead tiltinfection that has reached the inner ear
+
+The table is only a guide. The same sign can come from different illnesses, so a vet has to find the cause.
+
+
+### 1. Respiratory infections
+
+RSPCA Australia calls these the most common health problem in rats. Dust, aromatic pine and cedar oils and ammonia from urine irritate the airways, and then Mycoplasma bacteria take hold. Signs include sneezing, sniffling, clicking, fast laboured breathing, red discharge and weight loss.
+
+By the time the problem is noticed, the lung changes are often permanent. Treatment eases the condition, but the disease usually comes back. That is why it is worth seeing a vet at the very start. Read more in why is my rat sneezing.
+
+
+### 2. Tumours
+
+The most common cancer in rats is mammary tumours. Mammary tissue covers a large area in rats, so a lump can appear in places other than the belly. According to RSPCA Australia, a tumour can double in size in two weeks or less.
+
+Most of these tumours don’t spread to other organs and can usually be removed, but new ones may grow. A small tumour is easier to operate on, so show a new lump to a vet straight away. Spaying lowers the risk, most of all before three months of age. Whether it suits your rat is a decision to make with your vet.
+
+
+### 3. Overgrown front teeth
+
+A rat’s incisors grow throughout life. If a rat gnaws too little or its teeth don’t meet properly, they overgrow, injure the mouth and make eating difficult. Signs: eating less, drooling, weight loss, rubbing the face, sometimes a swollen face.
+
+A vet trims the teeth. Nail clippers are dangerous: the tooth can shatter or split lengthways. To prevent the problem, offer safe wooden toys or apple twigs to gnaw.
+
+
+### 4. Mites, worms and skin problems
+
+Fur mites cause itching and hair loss, and severe cases can be life-threatening. Bald patches also appear when bored or tense rats chew their own or each other’s fur. Worms often cause no signs, but with a heavy infestation a rat loses weight, becomes lethargic and scratches under the tail. A vet chooses the treatment, and all rats that live together are treated for parasites.
+
+
+### 5. Red tears
+
+Red crusts around the eyes and nose look like blood, but they are a pigment called porphyrin. The RSPCA explains that a small amount that doesn’t come back is not a worry, while a large amount can point to a serious problem. It is not a disease in itself but a sign of stress or illness, so the cause needs to be found.
+
+
+### 6. Obesity
+
+Rats gain weight easily. Don’t give them sweets or cakes. The core of the diet is rat pellets, with vegetables and a little fruit. Rats also need room to move and interesting things to do. For a food list, see what to feed a rat.
+
+
+### What else can happen
+
+PetMD also lists pituitary tumours, heart failure and bumblefoot, an inflammation of the feet, among common illnesses in rats. They are hard to suspect at home, which is one more reason for regular check-ups.
+
+
+### How to spot illness early
+- Watch your rats in the morning and evening, when they are active: how they move, breathe and eat.
+- Regularly run your fingers over the body to feel for lumps and sores.
+- Weigh your rats and write it down: weight loss is easy to miss by eye.
+- Change the bedding at least twice a week so ammonia doesn’t build up, and keep the room ventilated.
+- Keep new rats apart for four weeks: they can carry disease without any signs.
+- Don’t give human medicines or products meant for other animals.
+
+Sources:
+- https://kb.rspca.org.au/categories/companion-animals/other-pets/rats-and-mice/what-are-common-health-problems-in-rats
+- https://www.rspca.org.uk/adviceandwelfare/pets/rodents/rats/health
+- https://education.nsw.gov.au/teaching-and-learning/animals-in-schools/animals-in-schools-species/rats/rats-health
+- https://www.petmd.com/exotic/rat-care-sheet
 
 ## What to feed a rat: what’s allowed and what isn’t
 
@@ -1294,6 +1523,81 @@ Sources:
 - https://www.petmd.com/exotic/syrian-hamster-care-sheet
 - https://www.petmd.com/exotic/dwarf-hamster-care-sheet
 
+## Хвороби хомʼяків: 8 найчастіших проблем і їхні ознаки
+
+URL: https://roddihealth.app/blog/khomiaky/khvoroby-khomiakiv
+Updated: 2026-12-28
+
+Summary: У хомʼяків часто бувають діарея, перерослі зуби, проблеми із защічними мішками, шкірою, диханням і очима, а також абсцеси й пухлини. Хомʼяки швидко слабнуть і не показують болю. Якщо хомʼяк має діарею, важко дихає, не їсть або сидить згорбившись, їдьте до ветеринара того самого дня.
+
+
+### Ознаки й що вони можуть означати
+
+Що помітноЩо може бути причиноюМокре хутро під хвостом, рідкий посліддіарея, «мокрий хвіст»Слина, хомʼяк гірше їсть, худнеперерослі зуби, проблеми із защічним мішкомЩока довго роздута або щось звисає з ротазабитий або вивернутий защічний мішокПроплішини, свербіж, лусочкикліщі, грибок, рідше пухлина чи хвороба нирок або залозЧхання, виділення, часте диханняподразнення, інфекція легень або хвороба серцяГарячий болісний набрякабсцесЗбільшений живітпухлина, кіста або рідина через хворобу серця
+
+Таблиця лише допомагає зорієнтуватися. Та сама ознака буває за різних хвороб, тож причину визначає ветеринар.
+
+
+### 1. Діарея і «мокрий хвіст»
+
+«Мокрим хвостом» часто називають будь-яку діарею. Її спричиняють інфекції, паразити, стрес або різка зміна корму. Хомʼяк швидко втрачає рідину, тому PetMD радить показати його лікарю протягом доби. Найбільший ризик у молодих тварин віком 3–10 тижнів. Докладніше — у статті мокрий хвіст у хомʼяка.
+
+
+### 2. Перерослі зуби
+
+Зуби хомʼяка ростуть усе життя й сточуються під час гризіння. Якщо один різець зламався, протилежний може перерости. Тоді хомʼяк слинить, худне й перестає їсти, а на морді може утворитися абсцес. Регулярно оглядайте передні зуби, а підрізання довірте ветеринару.
+
+
+### 3. Защічні мішки
+
+Їжа може застрягти в мішку й спричинити запалення. Інколи мішок вивертається й звисає з рота. Не вправляйте його самі: тканина ніжна й легко рветься. За словами ветеринарки Сари Гарт (Vet Help Direct), забитий мішок часто чистять під седацією чи наркозом, а вивернутий інколи потребує операції.
+
+
+### 4. Шкіра й шерсть
+
+Проплішини бувають через кліщів, грибок, тертя об прути клітки, нестачу поживних речовин, хвороби нирок чи залоз. У дорослих хомʼяків PDSA згадує також T-клітинну лімфому, рак шкіри: шерсть випадає ділянками, тварина худне й млявіє. Грибок може перейти на людину, тож мийте руки після контакту.
+
+Не сплутайте хворобу з нормою: у сирійських хомʼяків на боках, а в карликових на животі є пахучі залози — темніші, інколи жирні ділянки шкіри. Але якщо така ділянка запалилася чи збільшилася, покажіть її лікарю.
+
+
+### 5. Дихання й серце
+
+Важке дихання часто вказує на інфекцію легень або хворобу серця, і ознаки цих хвороб схожі. За легеневої інфекції частіше течуть ніс і очі, за хвороби серця може збільшитися живіт. В обох випадках зволікати не можна. Поодиноке чхання без інших змін буває від пилу, диму чи освіжувача повітря.
+
+
+### 6. Очі
+
+Конʼюнктивіт спричиняють бактерії, травма, пил або хворі зуби. Очі хомʼяка дуже вразливі: через грубе поводження, падіння, підняття за шкірку чи інфекцію око може вийти з орбіти. PDSA вважає це невідкладним станом.
+
+
+### 7. Рани й абсцеси
+
+Рани зʼявляються після бійок або від гострих предметів. На їхньому місці може швидко вирости гарячий болісний набряк, тобто абсцес. Його чистить або видаляє ветеринар. Хомʼяків тримають поодинці, щоб вони не билися.
+
+
+### 8. Пухлини
+
+Пухлини в хомʼяків не рідкість, особливо на животі. PDSA пише, що більшість із них доброякісні, але нову грудку все одно треба показати: що раніше відомий діагноз, то кращий прогноз.
+
+
+### Що підвищує ризик
+
+Солодкі фрукти й ласощі ведуть до ожиріння та діабету, до якого особливо схильні російські карликові хомʼяки. На холоді хомʼяк може впасти в небезпечне заціпеніння, торпор, а в спеку — отримати тепловий удар. PDSA радить стабільні 18–21 °C. Пухнаста «вата» для гнізда небезпечна: вона обмотує лапи й може закупорити кишківник.
+
+
+### Як помітити хворобу рано
+- Щодня дивіться, чи хомʼяк їсть, пʼє й активний увечері.
+- Перевіряйте хутро під хвостом: воно має бути сухим.
+- Раз на тиждень зважуйте хомʼяка, оглядайте зуби, кігті, шкіру й живіт.
+- Не давайте ліків без призначення: деякі антибіотики спричиняють у хомʼяків тяжкі розлади травлення.
+
+Sources:
+- https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/small-pets/hamsters-as-pets
+- https://vethelpdirect.com/vetblog/2020/08/06/does-my-hamster-need-the-vet/
+- https://www.petmd.com/exotic/condition/wet-tail-in-hamsters
+- https://www.petmd.com/exotic/hamster-care-sheet
+- https://www.rspca.org.uk/adviceandwelfare/pets/rodents/hamsters/health
+
 ## Мокрий хвіст у хомʼяка: симптоми й що робити
 
 URL: https://roddihealth.app/blog/khomiaky/mokryi-khvist-u-khomiaka
@@ -1522,6 +1826,83 @@ Sources:
 - https://kb.rspca.org.au/categories/companion-animals/other-pets/guinea-pigs/where-should-i-keep-my-guinea-pigs
 - https://www.petmd.com/exotic/guinea-pig-care-sheet
 
+## Хвороби морських свинок: 8 найчастіших проблем і їхні ознаки
+
+URL: https://roddihealth.app/blog/morski-svynky/khvoroby-morskykh-svynok
+Updated: 2026-12-28
+
+Summary: У морських свинок часто бувають хвороби зубів, зупинка травлення, нестача вітаміну C, кліщі, дихальні інфекції, запалення лап, камені в сечовому міхурі й кісти яєчників. Найважливіший сигнал — свинка перестала їсти або посліду поменшало. Це невідкладний стан: без лікування він може бути смертельним за 24–48 годин.
+
+
+### Ознаки й що вони можуть означати
+
+Що помітноЩо може бути причиноюНе їсть, посліду мало чи немаєзупинка травлення (стаз ШКТ), біль, хворі зубиМокре підборіддя, впускає їжупроблеми із зубамиСильний свербіж, проплішиникліщі, грибок, у самок також кісти яєчниківНабряклі суглоби, не хоче рухатисянестача вітаміну CЧхання, хрипи, виділення з носадихальна інфекція, пневмоніяПочервоніння або рана на стопіпододерматитКров у сечі, пищить, коли мочитьсякамені або інша хвороба сечових шляхів
+
+Таблиця лише допомагає зорієнтуватися. Та сама ознака буває за різних хвороб, тож причину визначає ветеринар.
+
+
+### 1. Зуби
+
+У морської свинки ростуть усі зуби, і передні, і задні. Якщо в раціоні мало сіна, задні зуби стираються нерівно, ранять язик і щоки й можуть навіть затиснути язик. Свинка цікавиться їжею, але не їсть, впускає шматочки, слинить і худне.
+
+Задніх зубів удома не видно, тому потрібен огляд у лікаря, часто під седацією. RSPCA Australia попереджає, що запущену хворобу рідко вдається вилікувати повністю, а профілактика проста: багато сіна й трави.
+
+
+### 2. Зупинка травлення
+
+Коли свинка мало їсть, кишківник сповільнюється або зупиняється. Причиною бувають біль, хворі зуби, стрес, зневоднення чи брак клітковини. За PetMD, без лікування це може закінчитися смертю за 24–48 годин, тож чекати до завтра не варто. Докладніше — у статті морська свинка не їсть.
+
+
+### 3. Нестача вітаміну C
+
+Свинки не виробляють вітамін C самі. Без нього набрякають суглоби, гіршає шерсть, хитаються зуби й повільно гояться рани. Потрібні щоденні свіжі овочі та гранули для морських свинок. Про ознаки й профілактику є окрема стаття: цинга в морської свинки.
+
+
+### 4. Кліщі та шкіра
+
+RSPCA Australia пише, що кліщі живуть на більшості свинок, а проблемою стають через стрес або поганий раціон. Свербіж буває таким сильним, що свинка роздирає шкіру, а інколи під час чухання починаються судоми. Проплішини спричиняють також грибок, інфекції й вигризання шерсті. Засіб від кліщів має підібрати ветеринар.
+
+
+### 5. Дихальні інфекції
+
+Найчастіше дихання погіршується через інфекцію чи пневмонію, рідше через хворобу серця, стрес або перегрівання. Ознаки: чхання, хрипи, виділення з носа, часте чи важке дихання. Якщо свинці важко дихати, це невідкладний стан.
+
+
+### 6. Пододерматит
+
+Це інфекція стопи. Спершу шкіра червоніє й трохи набрякає, а потім утворюється велика рана, і запалення може дійти до кісток. Сприяють цьому сітчаста підлога, брудна підстилка, довгі кігті й нестача вітаміну C. Щотижня оглядайте стопи.
+
+
+### 7. Камені в сечових шляхах
+
+Ветеринарний довідник під редакцією Йорга Маєра і Томаса Доннеллі називає камені поширеною проблемою старших свинок, після чотирьох років, особливо самок. Камені зазвичай складаються зі сполук кальцію, і їх добре видно на рентгені. Кров у клітці, часте сечовипускання чи писк під час нього — привід для термінового візиту. Якщо свинка зовсім не може помочитися, їдьте негайно.
+
+
+### 8. Кісти яєчників
+
+За RSPCA Australia, до 3–4 років кісти зʼявляються майже в усіх нестерилізованих самок. Більшість не шкодить, доки не стане дуже великою. Приблизно чверть кіст виробляє гормони: випадає шерсть, змінюються шкіра й матка. Чи потрібна стерилізація, обговоріть із ветеринаром.
+
+
+### Грудки, вуха й очі
+
+Грудка може бути абсцесом, запаленою залозою або пухлиною, і чимало таких станів лікуються. Сфотографуйте її поруч із монетою, щоб бачити, чи росте. Хворе вухо свербить, червоніє й погано пахне, а у важких випадках свинка нахиляє голову й ходить колами. Очні хвороби розвиваються швидко, тому почервоніння, сльози чи помутніння покажіть лікарю якнайшвидше.
+
+
+### Як помітити хворобу рано
+- Щодня перевіряйте апетит, кількість посліду, очі, ніс і ділянку під хвостом.
+- У теплу погоду двічі на день дивіться, чи суха й чиста задня частина тіла: на бруд злітаються мухи, а їхні личинки смертельно небезпечні.
+- Щотижня зважуйте свинку, оглядайте зуби, кігті й стопи.
+- Раз на рік показуйте свинку ветеринару, навіть якщо вона здорова.
+
+Sources:
+- https://kb.rspca.org.au/categories/companion-animals/other-pets/guinea-pigs/what-are-common-health-problems-in-guinea-pigs
+- https://kb.rspca.org.au/categories/companion-animals/other-pets/guinea-pigs/what-dental-problems-do-guinea-pigs-get
+- https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/small-pets/guinea-pig-health
+- https://www.rspca.org.uk/adviceandwelfare/pets/rodents/guineapigs/health
+- https://www.petmd.com/exotic/gi-stasis-in-guinea-pigs
+- https://www.petmd.com/exotic/conditions/cardiovascular/c_ex_gp_vitamin_c_deficiency
+- https://pmc.ncbi.nlm.nih.gov/articles/PMC7171464/
+
 ## Морська свинка не їсть: що робити
 
 URL: https://roddihealth.app/blog/morski-svynky/morska-svynka-ne-yist
@@ -1709,10 +2090,10 @@ Sources:
 - https://rspcavic.org/learn/caring-for-your-mice-and-rats/
 - https://education.nsw.gov.au/teaching-and-learning/animals-in-schools/animals-in-schools-species/mice/mice-environment
 
-## Як перевірити здоровʼя миші: щоденний огляд і тривожні ознаки
+## Хвороби домашніх мишей: ознаки, щоденний огляд і коли до ветеринара
 
 URL: https://roddihealth.app/blog/myshi/zdorovia-myshi
-Updated: 2026-11-16
+Updated: 2026-12-28
 
 Summary: Миші приховують нездужання, тож помітні симптоми часто означають, що тварина вже серйозно хвора. Короткий огляд уранці й увечері допомагає побачити зміни рано: тьмяні очі, скуйовджену шерсть, незвичне дихання, схуднення або мишу, яка сидить окремо від інших.
 
@@ -1851,6 +2232,76 @@ Sources:
 - https://kb.rspca.org.au/categories/companion-animals/other-pets/rats-and-mice/what-should-i-feed-my-rats
 - https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/small-pets/rats-as-pets
 - https://education.nsw.gov.au/teaching-and-learning/animals-in-schools/animals-in-schools-species/rats/rats-food-and-water
+
+## Хвороби домашніх щурів: 6 найчастіших проблем і їхні ознаки
+
+URL: https://roddihealth.app/blog/shchury/khvoroby-shchuriv
+Updated: 2026-12-28
+
+Summary: Найчастіше щури хворіють на дихальні інфекції, а найпоширеніший у них рак — пухлини молочних залоз. Трапляються також перерослі різці, кліщі, глисти й ожиріння. Щури приховують біль, тож звертатися до ветеринара варто вже через чхання, нову грудку, схуднення чи червоні виділення біля очей, які повторюються.
+
+
+### Ознаки й що вони можуть означати
+
+Що помітноЩо може бути причиноюЧхання, сопіння, клацання під час диханнядихальна інфекція, подразнення пилом чи аміакомЧервоні кірочки біля очей і носастрес або хвороба, часто дихальнаГрудка під шкіроюпухлина або абсцесСлина, схуднення, набряк мордиперерослі різці, абсцес кореня зубаСвербіж, проплішиникліщі, алергія або вигризання шерсті сусідомНахил головиінфекція, що дійшла до внутрішнього вуха
+
+Таблиця лише допомагає зорієнтуватися. Та сама ознака буває за різних хвороб, тож причину визначає ветеринар.
+
+
+### 1. Дихальні інфекції
+
+RSPCA Australia називає їх найпоширенішою проблемою зі здоровʼям у щурів. Пил, ароматні олії сосни й кедра та аміак із сечі подразнюють дихальні шляхи, а потім їх уражає бактерія мікоплазма. Ознаки: чхання, сопіння, клацання, часте важке дихання, червоні виділення, схуднення.
+
+Коли проблему помічають, зміни в легенях часто вже незворотні. Лікування полегшує стан, але хвороба зазвичай повертається. Тому важливо не чекати, а показати щура ветеринару на початку. Докладніше про це — у статті чому щур чхає.
+
+
+### 2. Пухлини
+
+Найпоширеніший рак у щурів — пухлини молочних залоз. Тканина цих залоз у щурів займає велику площу, тож грудка може зʼявитися не лише на животі. За RSPCA Australia, пухлина може подвоїтися за два тижні або швидше.
+
+Більшість таких пухлин не поширюється на інші органи, і їх зазвичай вдається видалити, але можуть вирости нові. Маленьку пухлину оперувати легше, тому нову грудку покажіть лікарю одразу. Ризик знижує стерилізація, найбільше — до тримісячного віку. Чи підходить вона вашій тварині, вирішують разом із ветеринаром.
+
+
+### 3. Перерослі різці
+
+Різці щура ростуть усе життя. Якщо він мало гризе або зуби змикаються неправильно, вони переростають, ранять рот і заважають їсти. Ознаки: щур гірше їсть, слинить, худне, тре морду, вона може набрякнути.
+
+Зуби підрізає ветеринар. Кусачки для нігтів небезпечні: зуб може тріснути або розколотися вздовж. Для профілактики давайте гризти безпечні деревʼяні іграшки чи гілочки яблуні.
+
+
+### 4. Кліщі, глисти й проблеми зі шкірою
+
+Хутрові кліщі викликають свербіж і випадання шерсті, а у важких випадках небезпечні для життя. Проплішини бувають і тоді, коли щури від нудьги чи напруження вигризають шерсть собі або одне одному. Глисти часто нічим себе не виявляють, але за сильного зараження щур худне, млявіє й чухає ділянку під хвостом. Засіб підбирає лікар, а від паразитів обробляють усіх щурів, які живуть разом.
+
+
+### 5. Червоні сльози
+
+Червоні кірочки біля очей і носа схожі на кров, але це пігмент порфірин. RSPCA пояснює: невелика кількість, яка не повторюється, не страшна, а велика може означати серйозну проблему. Це не окрема хвороба, а сигнал стресу чи нездужання, тож причину треба шукати.
+
+
+### 6. Зайва вага
+
+Щури легко гладшають. Солодощі й печиво їм не дають, основа раціону — гранули для щурів, до них овочі й трохи фруктів. Потрібні місце для руху й цікаві заняття. Що саме можна давати, читайте у статті чим годувати щура.
+
+
+### Що ще трапляється
+
+PetMD серед поширених хвороб щурів називає також пухлини гіпофіза, серцеву недостатність і пододерматит — запалення стоп. Запідозрити їх удома важко, і це ще одна причина для планових оглядів.
+
+
+### Як помітити хворобу рано
+- Спостерігайте за щурами вранці й увечері, коли вони активні: як рухаються, дихають і їдять.
+- Регулярно проводьте пальцями по тілу, шукайте грудки й ранки.
+- Зважуйте щурів і записуйте вагу: схуднення легко не помітити на око.
+- Міняйте підстилку щонайменше двічі на тиждень, щоб не накопичувався аміак, і провітрюйте кімнату.
+- Нових щурів тримайте окремо чотири тижні: вони можуть переносити хворобу без ознак.
+- Не давайте людських ліків і препаратів для інших тварин.
+
+Sources:
+- https://kb.rspca.org.au/categories/companion-animals/other-pets/rats-and-mice/what-are-common-health-problems-in-rats
+- https://www.rspca.org.uk/adviceandwelfare/pets/rodents/rats/health
+- https://education.nsw.gov.au/teaching-and-learning/animals-in-schools/animals-in-schools-species/rats/rats-health
+- https://www.petmd.com/exotic/rat-care-sheet
 
 ## Скільки живуть домашні гризуни: щури, хомʼяки, свинки, дегу
 
@@ -2027,12 +2478,19 @@ Sources:
 - https://www.rspca.org.uk/adviceandwelfare/pets/rodents/chinchillas/health
 - https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/small-pets/chinchilla-health
 
-## Здоровʼя шиншили: зуби, хутро, травлення й тривожні ознаки
+## Хвороби шиншил: зуби, травлення, хутро й тривожні ознаки
 
 URL: https://roddihealth.app/blog/shynshyly/zdorovia-shynshyly
-Updated: 2026-11-16
+Updated: 2026-12-28
 
 Summary: Зуби шиншили ростуть усе життя, тому основа раціону — необмежене сіно, а не солодкі суміші. Слина на підборідді, гірший апетит, схуднення чи менше посліду можуть означати біль у роті або проблеми з травленням. Шиншили приховують хворобу, тож такі ознаки — привід звернутися до ветеринара одразу.
+
+
+### Ознаки й що вони можуть означати
+
+Що помітноЩо може бути причиноюМокре підборіддя, шиншила впускає їжупроблеми із зубамиПосліду мало або немає, шиншила не їстьбіль, хворі зуби, зупинка травленняДіарея або мʼякий послідрозлад травленняХутро випадає клаптикамистрес, грубе поводження, хвороба чи травма
+
+Та сама ознака буває за різних хвороб, тож причину визначає ветеринар.
 
 
 ### Чому важливо помітити рано
