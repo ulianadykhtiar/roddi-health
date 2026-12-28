@@ -1,11 +1,12 @@
 /* Language choice: Ukrainian or English.
  *
- * - Nothing is redirected on the first visit. If the browser's language differs from the page's, a small dialog asks which
- *   language to show. Search engines never see it (no script, no saved choice), so they index both versions as they are.
- * - The choice is kept in localStorage (roddi:lang). It is also saved when a visitor uses the UA/EN switcher.
+ * - If the browser's language differs from the page's, a slim bar above the header offers the other version. It is part of the
+ *   page and never covers the text: search engines run scripts too, so nothing here may hide the content.
+ * - The bar goes in as soon as <body> exists, before the first paint, so nothing jumps. That is why the script tag has no defer.
+ * - The choice is kept in localStorage (roddi:lang). It is saved when a visitor uses the bar's link or the UA/EN switcher.
+ *   Closing the bar only hides it for good (roddi:lang-bar); it is not a language choice.
  * - Later, a visitor who chose a language and lands on the other version from outside the site (a search result, a link)
  *   is taken to the version they chose.
- * - The cookie banner (clarity.js) waits until the dialog is closed, so the two never stack.
  * Both language versions are linked with <link rel="alternate" hreflang="..."> in the head; that is where the target comes from. */
 (function (w, d) {
   var KEY = 'roddi:lang';
@@ -36,46 +37,42 @@
     if (target) { location.replace(target + location.search + location.hash); return; }
     return;
   }
-  if (wanted === cur || !alt(wanted)) return;
+  var BAR = 'roddi:lang-bar';
+  var closed = false;
+  try { closed = localStorage.getItem(BAR) === 'closed'; } catch (e) {}
+  if (wanted === cur || closed) return;
 
-  w.roddiLangPending = true;
-
-  function finish(choice) {
-    write(choice);
-    w.roddiLangPending = false;
-    w.dispatchEvent(new Event('roddi:lang-done'));
-  }
+  // Written in the language it offers: that is the one the visitor reads.
+  var TEXT = {
+    uk: { msg: 'Цей сайт є й українською', go: 'Перейти', close: 'Закрити', label: 'Мова сайту' },
+    en: { msg: 'This site is also in English', go: 'Switch', close: 'Close', label: 'Site language' }
+  }[wanted];
 
   function show() {
+    var target = alt(wanted);
+    if (!target) return;
     var st = d.createElement('style');
-    st.textContent = '.lp{border:0;padding:0;margin:auto;inset:0;background:transparent;max-width:none;max-height:none;color:#0f0f11;font:400 15px/1.45 Onest,system-ui,sans-serif}' +
-      '.lp::backdrop{background:rgba(15,15,17,.45);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}' +
-      '.lp-box{box-sizing:border-box;width:min(400px,calc(100vw - 32px));padding:28px 24px 24px;border-radius:28px;background:#fff;text-align:center;box-shadow:0 24px 64px -24px rgba(15,15,17,.5)}' +
-      '.lp-t{margin:0 0 4px;font-size:22px;line-height:1.15;font-weight:600;letter-spacing:-.02em}.lp-s{margin:0 0 20px;color:#6e727a}' +
-      '.lp-row{display:flex;gap:10px}.lp-b{flex:1;min-height:48px;border:0;border-radius:999px;font:500 15px Onest,system-ui,sans-serif;cursor:pointer;background:#fff;color:#0f0f11;box-shadow:inset 0 0 0 1px #d9dce1;transition:translate .2s ease}' +
-      '.lp-b:hover{translate:0 -1px}.lp-b.is-main{background:#0f0f11;color:#fff;box-shadow:none}.lp-b:focus-visible{outline:2px solid #3172c8;outline-offset:2px}' +
-      '@media (prefers-reduced-motion:reduce){.lp-b{transition:none}}';
+    st.textContent = '.lb{position:relative;z-index:50;box-sizing:border-box;display:flex;align-items:center;justify-content:center;gap:10px;min-height:44px;padding:0 48px 0 16px;background:#e4edfb;color:#0f0f11;font:400 14px/1.3 Onest,system-ui,sans-serif}' +
+      '.lb p{margin:0}.lb a{display:inline-flex;align-items:center;min-height:44px;color:#0f0f11;font-weight:500;text-decoration:underline;text-underline-offset:3px}.lb a:hover{color:#0768ce}' +
+      '.lb button{position:absolute;right:2px;top:0;width:44px;height:44px;padding:0;border:0;background:none;color:#0f0f11;cursor:pointer}.lb svg{display:block;margin:auto}' +
+      '.lb a:focus-visible,.lb button:focus-visible{outline:2px solid #3172c8;outline-offset:-4px;border-radius:10px}';
     d.head.appendChild(st);
-    var dlg = d.createElement('dialog');
-    dlg.className = 'lp';
-    dlg.setAttribute('aria-labelledby', 'lp-t');
-    var names = { uk: 'Українська', en: 'English' };
-    var order = wanted === 'en' ? ['en', 'uk'] : ['uk', 'en'];
-    dlg.innerHTML = '<div class="lp-box"><h2 class="lp-t" id="lp-t">Choose your language</h2><p class="lp-s">Оберіть мову сайту</p><div class="lp-row">' +
-      order.map(function (l, i) { return '<button type="button" class="lp-b' + (i === 0 ? ' is-main' : '') + '" data-l="' + l + '" lang="' + l + '">' + names[l] + '</button>'; }).join('') + '</div></div>';
-    d.body.appendChild(dlg);
-    var done = false;
-    function pick(l) {
-      if (done) return; done = true;
-      finish(l);
-      dlg.close();
-      var target = l !== cur ? alt(l) : null;
-      if (target) location.href = target + location.search + location.hash; else dlg.remove();
-    }
-    dlg.addEventListener('click', function (e) { var b = e.target.closest('button[data-l]'); if (b) pick(b.getAttribute('data-l')); });
-    dlg.addEventListener('cancel', function (e) { e.preventDefault(); pick(cur); }); // Esc keeps the page as it is and remembers that
-    if (dlg.showModal) dlg.showModal(); else dlg.setAttribute('open', '');
-    var first = dlg.querySelector('button'); if (first) first.focus();
+    var bar = d.createElement('aside');
+    bar.className = 'lb';
+    bar.lang = wanted;
+    bar.setAttribute('aria-label', TEXT.label);
+    bar.innerHTML = '<p>' + TEXT.msg + '</p><a hreflang="' + wanted + '">' + TEXT.go + '</a><button type="button" aria-label="' + TEXT.close + '">' +
+      '<svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M2 2l10 10M12 2L2 12"/></svg></button>';
+    var a = bar.querySelector('a');
+    a.href = target + location.search;
+    a.addEventListener('click', function () { write(wanted); });
+    bar.querySelector('button').addEventListener('click', function () {
+      try { localStorage.setItem(BAR, 'closed'); } catch (e) {}
+      bar.remove();
+      w.dispatchEvent(new Event('resize')); // scroll effects measure the page again
+    });
+    d.body.insertBefore(bar, d.body.firstChild);
   }
-  if (d.readyState === 'loading') d.addEventListener('DOMContentLoaded', show); else show();
+  if (d.body) show();
+  else new MutationObserver(function (_, o) { if (d.body) { o.disconnect(); show(); } }).observe(d.documentElement, { childList: true });
 })(window, document);

@@ -1655,8 +1655,8 @@ def page(lang, slug, title, desc, jsonld, main, img=None, og='article'):
   <link rel="stylesheet" href="{up}assets/fonts/fonts.css?v=1">
   <link rel="stylesheet" href="{up}assets/tailwind.css?v=blue1">
   <link rel="stylesheet" href="{up}assets/styles.css?v=blue2">
-  <script src="{up}assets/lang-prompt.js?v=blue1"></script>
-  <script src="{up}assets/clarity.js?v=blue1"></script>
+  <script src="{up}assets/lang-prompt.js?v=bar1"></script>
+  <script src="{up}assets/clarity.js?v=bar1"></script>
   <link rel="stylesheet" href="{up}assets/theme.css?v=blue1">
   <link rel="stylesheet" href="{up}assets/app-home.css?v=blue1">
   <link rel="stylesheet" href="{up}assets/pages.css?v=blue1">

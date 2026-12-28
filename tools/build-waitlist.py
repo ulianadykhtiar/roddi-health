@@ -91,7 +91,7 @@ def page(lang):
   <link rel="stylesheet" href="/assets/fonts/fonts.css?v=1">
   <link rel="stylesheet" href="/assets/tailwind.css?v=blue4">
   <link rel="stylesheet" href="/assets/styles.css?v=blue2">
-  <script src="/assets/clarity.js?v=blue1" defer></script>
+  <script src="/assets/clarity.js?v=bar1" defer></script>
   <link rel="stylesheet" href="/assets/theme.css?v=blue1">
   <link rel="stylesheet" href="/assets/app-home.css?v=hero67">
   <link rel="stylesheet" href="/assets/pages.css?v=blue1">
