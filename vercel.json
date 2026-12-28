@@ -585,6 +585,96 @@
       "source": "/en/blog/hamsters/khomiak-dlia-novachka.html",
       "destination": "/en/blog/hamsters/hamster-for-beginners",
       "permanent": true
+    },
+    {
+      "source": "/blog/khvoroby-shchuriv",
+      "destination": "/blog/shchury/khvoroby-shchuriv",
+      "permanent": true
+    },
+    {
+      "source": "/blog/khvoroby-shchuriv.html",
+      "destination": "/blog/shchury/khvoroby-shchuriv",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/khvoroby-shchuriv",
+      "destination": "/en/blog/rats/rat-health-problems",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/khvoroby-shchuriv.html",
+      "destination": "/en/blog/rats/rat-health-problems",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/rats/khvoroby-shchuriv",
+      "destination": "/en/blog/rats/rat-health-problems",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/rats/khvoroby-shchuriv.html",
+      "destination": "/en/blog/rats/rat-health-problems",
+      "permanent": true
+    },
+    {
+      "source": "/blog/khvoroby-khomiakiv",
+      "destination": "/blog/khomiaky/khvoroby-khomiakiv",
+      "permanent": true
+    },
+    {
+      "source": "/blog/khvoroby-khomiakiv.html",
+      "destination": "/blog/khomiaky/khvoroby-khomiakiv",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/khvoroby-khomiakiv",
+      "destination": "/en/blog/hamsters/hamster-health-problems",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/khvoroby-khomiakiv.html",
+      "destination": "/en/blog/hamsters/hamster-health-problems",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/hamsters/khvoroby-khomiakiv",
+      "destination": "/en/blog/hamsters/hamster-health-problems",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/hamsters/khvoroby-khomiakiv.html",
+      "destination": "/en/blog/hamsters/hamster-health-problems",
+      "permanent": true
+    },
+    {
+      "source": "/blog/khvoroby-morskykh-svynok",
+      "destination": "/blog/morski-svynky/khvoroby-morskykh-svynok",
+      "permanent": true
+    },
+    {
+      "source": "/blog/khvoroby-morskykh-svynok.html",
+      "destination": "/blog/morski-svynky/khvoroby-morskykh-svynok",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/khvoroby-morskykh-svynok",
+      "destination": "/en/blog/guinea-pigs/guinea-pig-health-problems",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/khvoroby-morskykh-svynok.html",
+      "destination": "/en/blog/guinea-pigs/guinea-pig-health-problems",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/guinea-pigs/khvoroby-morskykh-svynok",
+      "destination": "/en/blog/guinea-pigs/guinea-pig-health-problems",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/guinea-pigs/khvoroby-morskykh-svynok.html",
+      "destination": "/en/blog/guinea-pigs/guinea-pig-health-problems",
+      "permanent": true
     }
   ]
 }

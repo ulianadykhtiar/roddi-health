@@ -159,7 +159,7 @@ var BLOG_ARTICLES = [
  {
   "rodent": "mouse",
   "topic": "Symptoms",
-  "title": "How to check a pet mouse’s health: daily check and warning signs",
+  "title": "Mouse health problems: common illnesses, symptoms and daily check",
   "excerpt": "Mice hide illness, so by the time symptoms are obvious a mouse is often already seriously ill. A short check every morning and evening helps you spot changes early: dull eyes, a ruffled coat, unusual breathing, weight loss or a mouse that sits apart from the others.",
   "tags": "health check sick mouse sneezing breathing coat mites tumour lump teeth weight loss",
   "source": "Roddi Health",
@@ -212,7 +212,7 @@ var BLOG_ARTICLES = [
  {
   "rodent": "chinchilla",
   "topic": "Symptoms",
-  "title": "Chinchilla health: teeth, fur, digestion and warning signs",
+  "title": "Chinchilla health problems: teeth, digestion, fur and warning signs",
   "excerpt": "A chinchilla’s teeth grow throughout life, so the core of its diet is unlimited hay, not sugary mixes. Saliva on the chin, a poorer appetite, weight loss or fewer droppings can mean mouth pain or digestive trouble. Chinchillas hide illness, so these signs are a reason to see a vet straight away.",
   "tags": "teeth drooling slobbers hay droppings not eating fur loss stress temperature heat",
   "source": "Roddi Health",
@@ -310,6 +310,58 @@ var BLOG_ARTICLES = [
    "lic": "CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:Syrian_hamster_on_blanket.jpg",
    "pos": "50% 40%"
+  }
+ },
+ {
+  "rodent": "rat",
+  "topic": "Symptoms",
+  "title": "Rat health problems: 6 common illnesses and their symptoms",
+  "excerpt": "The most common health problem in pet rats is respiratory disease, and the most common cancer is mammary tumours. Overgrown front teeth, mites, worms and obesity also occur. Rats hide pain, so sneezing, a new lump, weight loss or red staining around the eyes that keeps coming back is already a reason to see a vet.",
+  "tags": "rat health problems illnesses symptoms sneezing lump tumour teeth mites itching porphyrin obesity head tilt",
+  "source": "Roddi Health",
+  "url": "/en/blog/rats/rat-health-problems",
+  "internal": true,
+  "featured": false,
+  "photo": {
+   "src": "4/41/Fancy_rat_husky.jpg",
+   "by": "Eurovaran",
+   "lic": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Fancy_rat_husky.jpg",
+   "pos": "50% 35%"
+  }
+ },
+ {
+  "rodent": "hamster",
+  "topic": "Symptoms",
+  "title": "Hamster health problems: 8 common illnesses and their symptoms",
+  "excerpt": "Common hamster health problems include diarrhoea, overgrown teeth, cheek pouch, skin, breathing and eye problems, abscesses and tumours. Hamsters go downhill quickly and don’t show pain. If a hamster has diarrhoea, struggles to breathe, stops eating or sits hunched, see a vet the same day.",
+  "tags": "hamster health problems illnesses symptoms wet tail diarrhoea teeth cheek pouch hair loss eye lump belly breathing abscess",
+  "source": "Roddi Health",
+  "url": "/en/blog/hamsters/hamster-health-problems",
+  "internal": true,
+  "featured": false,
+  "photo": {
+   "src": "7/73/Syrian_Hamster_Mid-grooming.jpg",
+   "by": "John Stockla",
+   "lic": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Syrian_Hamster_Mid-grooming.jpg"
+  }
+ },
+ {
+  "rodent": "guinea-pig",
+  "topic": "Symptoms",
+  "title": "Guinea pig health problems: 8 common illnesses and their symptoms",
+  "excerpt": "Common guinea pig health problems include dental disease, GI stasis, vitamin C deficiency, mites, respiratory infections, bumblefoot, bladder stones and ovarian cysts. The most important warning sign is a guinea pig that stops eating or leaves fewer droppings. This is an emergency: without treatment it can be fatal within 24–48 hours.",
+  "tags": "guinea pig health problems illnesses symptoms not eating teeth drooling scurvy mites itching feet blood in urine stones ovarian cyst lump",
+  "source": "Roddi Health",
+  "url": "/en/blog/guinea-pigs/guinea-pig-health-problems",
+  "internal": true,
+  "featured": false,
+  "photo": {
+   "src": "b/bc/Caviidae_Cavia_porcellus_1.jpg",
+   "by": "NasserHalaweh",
+   "lic": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Caviidae_Cavia_porcellus_1.jpg"
   }
  }
 ];
