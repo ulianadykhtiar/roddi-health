@@ -110,6 +110,7 @@ def build(lang):
     prefix = '' if lang == 'uk' else '../'
     src = (ROOT / ('blog.html' if lang == 'uk' else 'en/blog.html')).read_text(encoding='utf-8')
     head = src[:src.index('</head>')]
+    head = re.sub(r'  <style>.*?</style>\n', '', head, flags=re.S)  # styles for the post list only
     seo = '\n'.join([
         f'  <title>{c["title"]}</title>',
         '  <link rel="icon" type="image/svg+xml" href="%sassets/favicon.svg?v=blue2">' % prefix,

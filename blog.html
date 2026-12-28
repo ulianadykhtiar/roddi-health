@@ -43,6 +43,11 @@
   <link rel="stylesheet" href="assets/theme.css?v=blue1">
   <link rel="stylesheet" href="assets/app-home.css?v=blue1">
   <link rel="stylesheet" href="assets/pages.css?v=blue1">
+  <style>
+    /* Until the script draws the cards, the grid keeps a screen of space, so nothing below it shows and then jumps down. */
+    .js #blog-grid:has(.blog-static) { min-height: 100vh; }
+    html:not(.js) #blog-chips { display: none; } /* the filter needs the script */
+  </style>
 </head>
 <body class="page-soft">
 <a class="skip-link" href="#main">Перейти до змісту</a>
@@ -102,7 +107,7 @@
       </form>
 
       <div data-reveal="fade" data-d="400" class="mt-[24px] md:mt-[32px]">
-        <div id="blog-chips" role="group" aria-label="Фільтр за твариною" class="mx-auto flex max-w-[1040px] flex-wrap justify-center gap-[8px]"></div>
+        <div id="blog-chips" role="group" aria-label="Фільтр за твариною" class="mx-auto flex max-w-[1040px] flex-wrap justify-center gap-[8px]"><button type="button" class="chip" data-r="all" aria-pressed="true">Усі тварини<span class="chip-n">21</span></button><button type="button" class="chip" data-r="rat" aria-pressed="false">Щури<span class="chip-n">5</span></button><button type="button" class="chip" data-r="hamster" aria-pressed="false">Хом’яки<span class="chip-n">4</span></button><button type="button" class="chip" data-r="guinea-pig" aria-pressed="false">Морські свинки<span class="chip-n">5</span></button><button type="button" class="chip" data-r="chinchilla" aria-pressed="false">Шиншили<span class="chip-n">2</span></button><button type="button" class="chip" data-r="degu" aria-pressed="false">Дегу<span class="chip-n">2</span></button><button type="button" class="chip" data-r="mouse" aria-pressed="false">Миші<span class="chip-n">2</span></button><button type="button" class="chip" data-r="rabbit" aria-pressed="false">Кролики<span class="chip-n">1</span></button></div>
       </div>
     </div>
   </div>
@@ -112,7 +117,7 @@
 <main id="main" class="bg-white px-5 pt-[32px] pb-[96px] md:pb-[130px]">
   <div class="mx-auto max-w-[1280px]">
     <div class="flex flex-wrap items-baseline justify-between gap-[12px]">
-      <p id="blog-count" class="t-body font-semibold text-[#6f6a73]" aria-live="polite"></p>
+      <p id="blog-count" class="t-body font-semibold text-[#6f6a73]" aria-live="polite">21 стаття</p>
       <button type="button" id="blog-reset" class="t-small font-semibold link hidden">Скинути фільтри</button>
     </div>
 
