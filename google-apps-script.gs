@@ -178,26 +178,26 @@ var TEXT = {
   uk: {
     subject: 'Ви в списку очікування Roddi Health',
     hi: 'Ви в списку!',
-    lead: 'Дякуємо, що приєдналися до Roddi Health. Це застосунок, який допомагає не пропускати ліки, стежити за вагою й станом гризунів і приходити до ветеринара з готовою історією.',
+    lead: 'Дякуємо, що приєдналися до Roddi Health. Це застосунок, який допомагає не пропускати ліки, стежити за вагою й станом улюбленців і приходити до ветеринара з готовою історією.',
     stepsTitle: 'Що вас чекає',
     steps: [['&#x1F48A;', 'Ліки без пропусків', 'Нагадування про кожну дозу для кожного улюбленця'],
             ['&#x2696;&#xFE0F;', 'Вага й самопочуття', 'Усе в одному місці, зі зрозумілою динамікою'],
             ['&#x1F4CB;', 'Історія для ветеринара', 'Показуєте на візиті, а не згадуєте по пам’яті']],
     next: 'Ми напишемо вам, щойно запустимось, і першими запросимо до раннього доступу.',
-    cta: 'Читати блог про гризунів',
+    cta: 'Читати блог',
     foot: 'Ви отримали цей лист, бо залишили email на roddihealth.app.',
     unsub: 'Відписатися'
   },
   en: {
     subject: 'You’re on the Roddi Health waitlist',
     hi: 'You’re on the list!',
-    lead: 'Thanks for joining Roddi Health, an app that helps you never miss a dose, track your rodent’s weight and condition, and arrive at the vet with the history ready.',
+    lead: 'Thanks for joining Roddi Health, an app that helps you never miss a dose, track your pet’s weight and condition, and arrive at the vet with the history ready.',
     stepsTitle: 'What to expect',
     steps: [['&#x1F48A;', 'No missed doses', 'A reminder for every dose, for every pet'],
             ['&#x2696;&#xFE0F;', 'Weight and wellbeing', 'Everything in one place, with clear trends'],
             ['&#x1F4CB;', 'History for the vet', 'Show it at the visit instead of remembering']],
     next: 'We’ll email you as soon as we launch, and you’ll be the first to get early access.',
-    cta: 'Read the rodent blog',
+    cta: 'Read the blog',
     foot: 'You got this email because you left your address at roddihealth.app.',
     unsub: 'Unsubscribe'
   }

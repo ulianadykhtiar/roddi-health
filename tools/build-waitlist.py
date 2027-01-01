@@ -16,12 +16,12 @@ VIDEO_START = 2.45   # «старт» printed by that script: seconds before the
 
 COPY = {
     'uk': dict(
-        file='waitlist.html', path='/waitlist', home='/', privacy='/privacy', locale='uk_UA', og='og-uk-v4.jpg',
+        file='waitlist.html', path='/waitlist', home='/', privacy='/privacy', locale='uk_UA', og='og-uk-v5.jpg',
         title='Список очікування · Roddi Health',
-        desc='Додаток для здоров’я щурів, хом’яків, морських свинок та інших гризунів. Залиште email, щоб отримати ранній доступ і бонус для списку очікування.',
+        desc='Додаток для здоров’я щурів, хом’яків, морських свинок, кроликів, їжаків, тхорів та інших маленьких улюбленців. Залиште email, щоб отримати ранній доступ і бонус для списку очікування.',
         skip='Перейти до змісту', home_label='Roddi Health — на головну', lang_label='Мова сторінки',
         badge='Скоро запуск',
-        h1='Усе про здоров’я вашого гризуна в&nbsp;одному додатку',
+        h1='Усе про здоров’я вашого маленького улюбленця в&nbsp;одному додатку',
         lead='Ліки, вага, самопочуття й візити до ветеринара. Для щурів, хом’яків, морських свинок та інших маленьких улюбленців.',
         ask='Залиште email. Ми напишемо, щойно додаток запуститься, і ви отримаєте доступ одними з перших.',
         ph='Ваш email', button='Хочу ранній доступ',
@@ -30,12 +30,12 @@ COPY = {
         bonus='Його отримають усі, хто записався до запуску. Що саме, розкажемо в листі. А під час бети додаток безкоштовний.',
         more='Докладніше про Roddi Health'),
     'en': dict(
-        file='en/waitlist.html', path='/en/waitlist', home='/en', privacy='/en/privacy', locale='en_US', og='og-en-v4.jpg',
+        file='en/waitlist.html', path='/en/waitlist', home='/en', privacy='/en/privacy', locale='en_US', og='og-en-v5.jpg',
         title='Join the waitlist · Roddi Health',
-        desc='A health app for rats, hamsters, guinea pigs and other small pets. Leave your email to get early access and a bonus for the waitlist.',
+        desc='A health app for rats, hamsters, guinea pigs, rabbits, hedgehogs, ferrets and other small pets. Leave your email to get early access and a bonus for the waitlist.',
         skip='Skip to content', home_label='Roddi Health — home', lang_label='Page language',
         badge='Launching soon',
-        h1='Your rodent’s health, all in&nbsp;one app',
+        h1='Your small pet’s health, all in&nbsp;one app',
         lead='Medication, weight, wellbeing and vet visits. For rats, hamsters, guinea pigs and other small pets.',
         ask='Leave your email. We’ll write as soon as the app launches, and you’ll be among the first to get access.',
         ph='Your email', button='Get early access',

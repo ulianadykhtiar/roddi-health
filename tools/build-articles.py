@@ -1562,7 +1562,7 @@ CHROME = {'uk': chrome(blog, relink), 'en': chrome(blog_en, relink_en)}
 UP = {'uk': '/', 'en': '/'}
 DIR = {'uk': 'blog', 'en': 'en/blog'}
 LOCALE = {'uk': 'uk_UA', 'en': 'en_US'}
-OG_IMG = {'uk': 'assets/og-uk-v4.jpg', 'en': 'assets/og-en-v4.jpg'}
+OG_IMG = {'uk': 'assets/og-uk-v5.jpg', 'en': 'assets/og-en-v5.jpg'}
 THANKS = {'uk': '/thank-you', 'en': '/en/thank-you'}
 SKIP = {'uk': 'Перейти до змісту', 'en': 'Skip to content'}
 

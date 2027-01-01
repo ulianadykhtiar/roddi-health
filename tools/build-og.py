@@ -5,7 +5,7 @@ Left: the blue logo and the hero headline (Onest, with the little pet photos chi
 Right: the hero phone with the blue mascot hugging it, taken from the live markup of index.html,
 on the same pale blue dome. The page's own CSS and fonts are used, rendered with headless Chrome.
 
-    python3 tools/build-og.py          # writes assets/og-uk-v4.jpg and assets/og-en-v4.jpg
+    python3 tools/build-og.py          # writes assets/og-uk-v5.jpg and assets/og-en-v5.jpg
 
 Needs Google Chrome (macOS path below) and Pillow (to save JPEG). Not run in CI.
 """
@@ -13,7 +13,7 @@ import os, re, subprocess, sys, tempfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CHROME = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'
-OUT = {'uk': 'assets/og-uk-v4.jpg', 'en': 'assets/og-en-v4.jpg'}
+OUT = {'uk': 'assets/og-uk-v5.jpg', 'en': 'assets/og-en-v5.jpg'}
 SRC = {'uk': 'index.html', 'en': 'en/index.html'}
 URL = 'roddihealth.app'
 
@@ -72,13 +72,13 @@ def main():
     for lang in ('uk', 'en'):
         h1, phone = grab(lang)
         html = PAGE.format(lang=lang, h1=h1, phone=phone, url=URL, w=640 if lang == 'uk' else 670,
-                           size=64 if lang == 'uk' else 54, px=752, py=196, sc=0.62)
+                           size=58 if lang == 'uk' else 54, px=752, py=196, sc=0.62)
         tmp = os.path.join(ROOT, f'_og-{lang}.html')
         png = os.path.join(tempfile.gettempdir(), f'og-{lang}.png')
         try:
             open(tmp, 'w', encoding='utf-8').write(html)
             subprocess.run([CHROME, '--headless=new', '--disable-gpu', '--hide-scrollbars', '--force-device-scale-factor=1',
-                            '--window-size=1200,630', '--virtual-time-budget=4000', f'--screenshot={png}', 'file://' + tmp],
+                            '--window-size=1200,800', '--virtual-time-budget=4000', f'--screenshot={png}', 'file://' + tmp],
                            check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
         finally:
             if os.path.exists(tmp):
