@@ -117,7 +117,7 @@ def main():
 
     L = [HEAD, '## Main pages\n',
          f'- [Roddi Health in English]({BASE}/en): what the app does, who it is for, FAQ and early access sign-up',
-         f'- [Roddi Health українською]({BASE}/): додаток для здоров\'я гризунів, ранній доступ',
+         f'- [Roddi Health українською]({BASE}/): додаток для здоров\'я маленьких улюбленців, ранній доступ',
          f'- [Privacy policy]({BASE}/en/privacy): what is collected and why, who is responsible, how to unsubscribe or delete data',
          f'- [How we prepare materials]({BASE}/en/blog/pro-materialy): the editorial policy, sources, update and review dates\n']
     f_en = faq('en/index.html')
@@ -126,8 +126,8 @@ def main():
         for q, a in f_en:
             L.append(f'**{q}** {a}\n')
     L.append('## Blog\n')
-    L.append(f'- [Rodent health blog]({BASE}/en/blog): short guides on symptoms, nutrition, care and emergencies, each citing its veterinary sources')
-    L.append(f'- [Блог про здоров\'я гризунів]({BASE}/blog): короткі поради з посиланнями на ветеринарні джерела')
+    L.append(f'- [Small pet health blog]({BASE}/en/blog): short guides on symptoms, nutrition, care and emergencies, each citing its veterinary sources')
+    L.append(f'- [Блог про здоров\'я маленьких улюбленців]({BASE}/blog): короткі поради з посиланнями на ветеринарні джерела')
     for h, u in hubs_en:
         L.append(f'- [{h}]({u})')
     for h, u in hubs_uk:

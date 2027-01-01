@@ -11,7 +11,7 @@ The site is available in Ukrainian (default) and English. Articles are original 
 ## Main pages
 
 - [Roddi Health in English](https://roddihealth.app/en): what the app does, who it is for, FAQ and early access sign-up
-- [Roddi Health українською](https://roddihealth.app/): додаток для здоров'я гризунів, ранній доступ
+- [Roddi Health українською](https://roddihealth.app/): додаток для здоров'я маленьких улюбленців, ранній доступ
 - [Privacy policy](https://roddihealth.app/en/privacy): what is collected and why, who is responsible, how to unsubscribe or delete data
 - [How we prepare materials](https://roddihealth.app/en/blog/pro-materialy): the editorial policy, sources, update and review dates
 
@@ -27,12 +27,12 @@ The site is available in Ukrainian (default) and English. Articles are original 
 
 **Which animals is it for?** Rats, hamsters, guinea pigs, rabbits, chinchillas, degus, mice and other small pets. Don’t see yours? Write to us.
 
-**What do you do with my email?** We send launch news, early access invitations and, from time to time, emails about the app and useful topics for rodent owners. No spam, and you can unsubscribe at any time.
+**What do you do with my email?** We send launch news, early access invitations and, from time to time, emails about the app and useful topics for small-pet owners. No spam, and you can unsubscribe at any time.
 
 ## Blog
 
-- [Rodent health blog](https://roddihealth.app/en/blog): short guides on symptoms, nutrition, care and emergencies, each citing its veterinary sources
-- [Блог про здоров'я гризунів](https://roddihealth.app/blog): короткі поради з посиланнями на ветеринарні джерела
+- [Small pet health blog](https://roddihealth.app/en/blog): short guides on symptoms, nutrition, care and emergencies, each citing its veterinary sources
+- [Блог про здоров'я маленьких улюбленців](https://roddihealth.app/blog): короткі поради з посиланнями на ветеринарні джерела
 - [Chinchillas: health, food and care](https://roddihealth.app/en/blog/chinchillas)
 - [Degus: health, food and care](https://roddihealth.app/en/blog/degus)
 - [Guinea pigs: health, food and care](https://roddihealth.app/en/blog/guinea-pigs)

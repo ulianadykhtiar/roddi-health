@@ -13,7 +13,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 BASE = 'https://roddihealth.app'
-OG = {'uk': BASE + '/assets/og-uk-v4.jpg', 'en': BASE + '/assets/og-en-v4.jpg'}
+OG = {'uk': BASE + '/assets/og-uk-v5.jpg', 'en': BASE + '/assets/og-en-v5.jpg'}
 MAIL = 'roddihealth@gmail.com'
 
 T = {
@@ -24,11 +24,11 @@ T = {
         meta='Оновлено 19 листопада 2026', skip='Перейти до змісту', home='Головна', crumb='Політика конфіденційності', nav='Навігація',
         body=f'''
     <h2>Хто ми</h2>
-    <p>Roddi Health — додаток для здоров’я гризунів, який зараз розробляється. Сайт roddihealth.app ведуть Уляна і Вероніка Дихтяр, засновниці проєкту (далі «ми»). Ми відповідаємо за обробку ваших персональних даних. З будь-яких питань про ваші дані пишіть на <a href="mailto:{MAIL}">{MAIL}</a>.</p>
+    <p>Roddi Health — додаток для здоров’я маленьких улюбленців, який зараз розробляється. Сайт roddihealth.app ведуть Уляна і Вероніка Дихтяр, засновниці проєкту (далі «ми»). Ми відповідаємо за обробку ваших персональних даних. З будь-яких питань про ваші дані пишіть на <a href="mailto:{MAIL}">{MAIL}</a>.</p>
     <h2 id="data">Які дані ми збираємо і навіщо</h2>
     <ul>
-      <li><b>Email.</b> Ви залишаєте його у формі раннього доступу. Разом з ним ми зберігаємо дату й час, форму й сторінку, з якої ви підписалися, мову сайту та факт вашої згоди (версію її тексту). Навіщо: щоб написати вам про запуск і запросити до раннього доступу, а також час від часу надсилати новини застосунку й корисні матеріали про догляд за гризунами, щоб ви про нас не забували. Підстава: ваша згода.</li>
-      <li><b>Відповіді короткого опитування</b> (необов’язково): які у вас тварини й скільки їх, коли востаннє давали ліки, який у вас телефон (iPhone чи Android), чи хочете тестувати додаток, коментар. Вони прив’язані до вашого email. Навіщо: зрозуміти, що потрібно власникам гризунів, і спланувати запуск. Підстава: ваша згода.</li>
+      <li><b>Email.</b> Ви залишаєте його у формі раннього доступу. Разом з ним ми зберігаємо дату й час, форму й сторінку, з якої ви підписалися, мову сайту та факт вашої згоди (версію її тексту). Навіщо: щоб написати вам про запуск і запросити до раннього доступу, а також час від часу надсилати новини застосунку й корисні матеріали про догляд за маленькими улюбленцями, щоб ви про нас не забували. Підстава: ваша згода.</li>
+      <li><b>Відповіді короткого опитування</b> (необов’язково): які у вас тварини й скільки їх, коли востаннє давали ліки, який у вас телефон (iPhone чи Android), чи хочете тестувати додаток, коментар. Вони прив’язані до вашого email. Навіщо: зрозуміти, що потрібно власникам маленьких улюбленців, і спланувати запуск. Підстава: ваша згода.</li>
       <li><b>Листи до нас.</b> Якщо ви пишете на нашу пошту, ми зберігаємо листування, щоб відповісти.</li>
       <li><b>Технічні дані.</b> Хостинг автоматично зберігає службові журнали (IP-адреса, браузер, час запиту). Вони потрібні для безпеки й роботи сайту, ми їх не аналізуємо.</li>
     </ul>
@@ -64,11 +64,11 @@ T = {
         meta='Updated November 19, 2026', skip='Skip to content', home='Home', crumb='Privacy Policy', nav='Navigation',
         body=f'''
     <h2>Who we are</h2>
-    <p>Roddi Health is an app for rodent health that is currently in development. The roddihealth.app website is run by Uliana and Veronika Dykhtiar, the founders of the project (“we”). We are responsible for processing your personal data. For any question about your data, write to <a href="mailto:{MAIL}">{MAIL}</a>.</p>
+    <p>Roddi Health is an app for small pet health that is currently in development. The roddihealth.app website is run by Uliana and Veronika Dykhtiar, the founders of the project (“we”). We are responsible for processing your personal data. For any question about your data, write to <a href="mailto:{MAIL}">{MAIL}</a>.</p>
     <h2 id="data">What data we collect and why</h2>
     <ul>
-      <li><b>Email.</b> You leave it in the early access form. With it we store the date and time, the form and page you signed up from, the site language and the fact of your consent (the version of its text). Why: to write to you about the launch and invite you to early access, and from time to time to send app news and useful materials about rodent care, so you do not forget about us. Legal basis: your consent.</li>
-      <li><b>Answers to the short survey</b> (optional): which pets you have and how many, when you last gave medication, what phone you use (iPhone or Android), whether you want to test the app, and a comment. They are linked to your email. Why: to understand what rodent owners need and plan the launch. Legal basis: your consent.</li>
+      <li><b>Email.</b> You leave it in the early access form. With it we store the date and time, the form and page you signed up from, the site language and the fact of your consent (the version of its text). Why: to write to you about the launch and invite you to early access, and from time to time to send app news and useful materials about small pet care, so you do not forget about us. Legal basis: your consent.</li>
+      <li><b>Answers to the short survey</b> (optional): which pets you have and how many, when you last gave medication, what phone you use (iPhone or Android), whether you want to test the app, and a comment. They are linked to your email. Why: to understand what small-pet owners need and plan the launch. Legal basis: your consent.</li>
       <li><b>Emails to us.</b> If you write to our address, we keep the correspondence so we can reply.</li>
       <li><b>Technical data.</b> Our host automatically keeps service logs (IP address, browser, time of request). They are needed for security and for the site to work, and we do not analyze them.</li>
     </ul>

@@ -15,9 +15,9 @@
         "en": "/en"
       },
       "uk": {
-        "title": "Roddi Health — додаток для здоров’я гризунів",
-        "description": "Нагадування про ліки, журнал симптомів і ваги, історія візитів до ветеринара для щурів, хом’яків, морських свинок та інших гризунів. Ранній доступ.",
-        "app": "Мобільний додаток у розробці для власників гризунів: нагадування про ліки, журнал симптомів і ваги, історія візитів до ветеринара для кількох тварин.",
+        "title": "Roddi Health — додаток для здоров’я маленьких улюбленців",
+        "description": "Нагадування про ліки, журнал симптомів і ваги, візити до ветеринара: для щурів, хом’яків, морських свинок, кроликів, їжаків, тхорів та інших улюбленців. Ранній доступ.",
+        "app": "Мобільний додаток у розробці для власників маленьких улюбленців: нагадування про ліки, журнал симптомів і ваги, історія візитів до ветеринара для кількох тварин.",
         "faq": [
           [
             "Коли запуск?",
@@ -41,14 +41,14 @@
           ],
           [
             "Що ви робите з моєю поштою?",
-            "Надсилаємо новини про запуск, запрошення до раннього доступу й час від часу листи про застосунок та корисні теми для власників гризунів. Без спаму, відписатися можна будь-коли."
+            "Надсилаємо новини про запуск, запрошення до раннього доступу й час від часу листи про застосунок та корисні теми для власників маленьких улюбленців. Без спаму, відписатися можна будь-коли."
           ]
         ]
       },
       "en": {
-        "title": "Roddi Health: health tracking app for rodents",
-        "description": "Medication reminders, symptom and weight logs and vet visit history for rats, hamsters, guinea pigs and other small pets. Join early access.",
-        "app": "A mobile app in development for rodent owners: medication reminders, symptom and weight logs, and vet visit history for several pets.",
+        "title": "Roddi Health: health tracking app for small pets",
+        "description": "Medication reminders, symptom and weight logs and vet visit history for rats, hamsters, guinea pigs, rabbits, hedgehogs, ferrets and other small pets. Join early access.",
+        "app": "A mobile app in development for small-pet owners: medication reminders, symptom and weight logs, and vet visit history for several pets.",
         "faq": [
           [
             "When is the launch?",
@@ -72,7 +72,7 @@
           ],
           [
             "What do you do with my email?",
-            "We send launch news, early access invitations and, from time to time, emails about the app and useful topics for rodent owners. No spam, and you can unsubscribe at any time."
+            "We send launch news, early access invitations and, from time to time, emails about the app and useful topics for small-pet owners. No spam, and you can unsubscribe at any time."
           ]
         ]
       }
@@ -83,11 +83,11 @@
         "en": "/en/blog"
       },
       "uk": {
-        "title": "Блог про здоров’я гризунів: симптоми, харчування, догляд | Roddi Health",
+        "title": "Блог про здоров’я улюбленців: симптоми, харчування, догляд | Roddi Health",
         "description": "Короткі поради про здоров’я щурів, хом’яків, морських свинок, шиншил, дегу, мишей і кроликів із посиланнями на ветеринарні джерела."
       },
       "en": {
-        "title": "Rodent health blog: symptoms, nutrition and care | Roddi Health",
+        "title": "Small pet health blog: symptoms, nutrition and care | Roddi Health",
         "description": "Short guides on the health of rats, hamsters, guinea pigs, chinchillas, degus, mice and rabbits, with links to veterinary sources."
       }
     },
